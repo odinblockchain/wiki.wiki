@@ -1,4 +1,4 @@
-# ODIN
+# ΩDᏆN
 
 ## Contributing to the Technical Wiki
 
