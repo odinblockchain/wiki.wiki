@@ -5,7 +5,7 @@
 
 ## Foundation/Org
 - About
-- Governance
+- Current Governance
 - Future Governance
 
 ## Infrastructure
