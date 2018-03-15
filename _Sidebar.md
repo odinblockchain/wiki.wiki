@@ -22,19 +22,19 @@
 - Contributing
 - Ongoing Projects
 
-## ODIN Ecosystem (OE)
+## ΩDIN Ecosystem (OE)
 - ODIN Decentralised Platform (ODP)
 - ODIN Decentralised Applications (ODA)
 - ODIN Decentralised Extensions (ODE)
 
-## ODIN Platform (ODP)
+## ΩDIN Platform (ODP)
 - ODIN Identity (OID)
 - ODIN Smart Contracts (OSC)
 - ODIN Token Platform (OTP)
 - ODIN Decentralised Exchange (ODEX)
 - ODIN Payment Solution (OPS)
 
-## ODIN Applications (ODA)
+## ΩDIN Applications (ODA)
 - ODIN Secure Messenger (ODM)
 
-## ODIN Extensions (ODE)
+## ΩDIN Extensions (ODE)
