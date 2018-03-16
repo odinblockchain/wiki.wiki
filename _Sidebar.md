@@ -26,15 +26,16 @@
 - [ODIN Decentralised Platform (ODP)](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
 - [ODIN Decentralised Applications (ODA)](/panoetic/wiki/wiki/ODA-ODIN-Decentralised-Applications)
 - [ODIN Decentralised Extensions (ODE)](/panoetic/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
+- [ODIN Decentralised Repository (ODR)](/panoetic/wiki/wiki/ODR-ODIN-Decentralised-Repository)
 
 ## [ΩDIN Platform (ODP)](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
 - [ODIN Identity (OID)](/panoetic/wiki/wiki/OID-ODIN-Identity)
 - [ODIN Smart Contracts (OSC)](/panoetic/wiki/wiki/OSC-ODIN-Smart-Contract)
 - [ODIN Token Platform (OTP)](/panoetic/wiki/wiki/OTP-ODIN-Tokenization-Platform)
 - [ODIN Decentralised Exchange (ODEX)](/panoetic/wiki/wiki/ODEX-ODIN-Decentralised-EXchange)
-- ODIN Payment Solution (OPS)
+- [ODIN Payment Solution (OPS)](/panoetic/wiki/wiki/OPS-ODIN-Payment-Solution)
 
 ## [ΩDIN Applications (ODA)](/panoetic/wiki/wiki/ODA-ODIN-Decentralised-Applications)
-- [ODIN Secure Messenger (ODM)](/panoetic/wiki/wiki/OSM-ODIN-Secure-Messenger)
+- [ODIN Secure Messenger (OSM)](/panoetic/wiki/wiki/OSM-ODIN-Secure-Messenger)
 
 ## [ΩDIN Extensions (ODE)](/panoetic/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
