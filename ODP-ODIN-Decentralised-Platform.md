@@ -1,6 +1,8 @@
 # The ODIN Decentralised Platform (ODP)
 The ODP is the backbone of the OE. It consists of a set of systems that act as critical components, and protocols for multiple user facing applications. Developers can easily integrate and leverage these systems as stress-tested building blocks when developing their on-chain DApps, or off-chain apps.
 
+#### [› Read more about the OE](/panoetic/wiki/wiki/OE-ODIN-Ecosystem)
+
 ## ODP Entities
 
 ### The ODIN Blockchain
