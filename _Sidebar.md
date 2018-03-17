@@ -1,3 +1,5 @@
+## [Wiki home](/panoetic/wiki/wiki/)
+
 ## Basics
 - [Getting ODN](/panoetic/wiki/wiki/Getting-ODIN)
 - [FAQs](/panoetic/wiki/wiki/FAQ)
