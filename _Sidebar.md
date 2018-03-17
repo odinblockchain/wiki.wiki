@@ -3,6 +3,7 @@
 - [Getting ODN](/panoetic/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/panoetic/wiki/wiki/FAQ)~~ Stub
 - ~~[Glossary](/panoetic/wiki/wiki/Glossary)~~ Stub
+- ~~CC0 License~~ Stub
 
 ## Foundation/Org
 - ~~[About](/panoetic/wiki/wiki/ODIN-Introduction)~~ Stub
