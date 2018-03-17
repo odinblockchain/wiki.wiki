@@ -1,6 +1,5 @@
-## [ΩDIN Wiki home](/panoetic/wiki/wiki/)
-
 ## Basics
+- [Home](/panoetic/wiki/wiki/)
 - [Getting ODN](/panoetic/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/panoetic/wiki/wiki/FAQ)~~ Stub
 - ~~[Glossary](/panoetic/wiki/wiki/Glossary)~~ Stub
