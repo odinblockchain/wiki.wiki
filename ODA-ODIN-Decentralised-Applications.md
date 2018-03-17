@@ -3,5 +3,5 @@ Choosing to develop technologies as ODAs will be one of the fastest and most sta
 
 ODAs can benefit from the ODP infrastructure as an organic and compatible pre-existing stack to shorten the development cycle, provide steady updates of infrastructure, and insure compatibility of future components versions.
 
-### [Read more about the OE](/panoetic/wiki/wiki/OE-ODIN-Ecosystem)
-### [Read more about the ODP](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
+#### [› Read more about the OE](/panoetic/wiki/wiki/OE-ODIN-Ecosystem)
+#### [› Read more about the ODP](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
