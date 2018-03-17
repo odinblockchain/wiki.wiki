@@ -5,6 +5,11 @@ If you are interested in obtaining your first ODIN you can:
 * Purchase ODIN through an exchange ODIN is supported on;
 * Contribute back to ODIN in a meaningful way
   * Our community often sends eachother ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
+* Staking your ODIN balance through our ODIN-QT Wallet
+  * This requires an ODIN balance to start with
+
+#### [› Learn more about our available Wallets/Clients](/panoetic/wiki/wiki/ODIN-Clients)
+#### [› Learn more about staking](/panoetic/wiki/wiki/Blockchain-Consensus)
 
 ## Supported Cryptocurrency Exchanges
 ODIN is currently available on the following exchanges and is traded with the ODIN ticker symbol:
