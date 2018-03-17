@@ -12,9 +12,9 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
 * If offering a translation of a page they should:
   * Have a new page created with the translated copy of the original and a link,
   * Contain the language short-code in the Page Title (i.e., fr French, ru Russian)
-* New pages should:
-  * Contain a change commit message providing context as to what was done
-  * Include an Author stamp for contribution tracking purposes or if a member of the ODIN Ecosystem needs to get in contact with you: `<!--*Name Surname*, Github username, **email@domain** and/or other contact methods-->`
+* New pages:
+  * MUST contain an initial commit message, as well as major revisions, to provide context as to what was done;
+  * OPTIONALLY include an Author stamp for contribution tracking or if a member of the ODIN Ecosystem needs to get in contact with you: `<!--*Name Surname*, Github username, **email@domain** and/or other contact methods-->`
 
 ## ODIN Communities
 
