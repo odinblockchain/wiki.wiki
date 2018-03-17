@@ -1,1 +1,4 @@
-Stub
+# The ODIN Decentralised Repository ODR
+A decentralized repository holds a key functional role in many applications. This component of the ODP will empower many developers with creating a ubiquitous reference frame and document distribution system. Document addition, retention, encryption and deletion will be governed by smart contracts and platform fees are payed in ODN, where additional functionalities come at a premium.
+
+Initially the first versions of the ODR would be exclusively used by the OSM, as leveraging this tool will provide breakthrough improvements in performance. Once system matures it will be opened for all ODAs and ODEs.
