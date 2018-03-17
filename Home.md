@@ -15,7 +15,7 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
 * New pages:
   * MUST contain an initial commit message, as well as major revisions, to provide context as to what was done;
   * OPTIONALLY include an Author stamp for contribution tracking or if a member of the ODIN Ecosystem needs to get in contact with you: `<!--*Name Surname*, Github username, **email@domain** and/or other contact methods-->`
-* Contributions:
+* Contributors:
   * MUST have read and accepted the [CC0 Licensing](/panoetic/wiki/wiki/CC0-License) attributed to all contributions made to this Technical Wiki
 
 ## ODIN Communities
