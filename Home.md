@@ -9,9 +9,10 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
 * Do not change the title of a page, this will cause issues with internal/external links!
   * i.e., Changing the title of this page, or the `_sidebar` will cause organisation display issues.
   * Page Title changes should be handled by a seasoned contributor to the ODIN Ecosystem.
-* Translated pages should:
+* If offering a translation of a page they should:
   * Have a new page created with the translated copy of the original and a link,
   * Contain the language short-code in the Page Title (i.e., fr French, ru Russian)
+* New pages, most revisions _should_ contain a change commit message providing context as to what was done
 
 ## ODIN Communities
 
