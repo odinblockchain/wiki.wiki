@@ -1,0 +1,3 @@
+By making any contribution to this open source Technical Wiki, you are hereby permitting those contributions to be licensed under the Creative Commons "No Rights Reserved" CC0. The CC0 license has no rights reserved which makes your contributions available to the public domain. This will help to allow for the dissemination of information about ODIN, the ODIN Ecosystem, and any other works related to ODIN to the public in a completely permissive manner.
+
+#### [› Read more about the CC0 License](https://creativecommons.org/share-your-work/public-domain/cc0/)
