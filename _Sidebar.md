@@ -1,4 +1,4 @@
-## [Wiki home](/panoetic/wiki/wiki/)
+## [ΩDIN Wiki home](/panoetic/wiki/wiki/)
 
 ## Basics
 - [Getting ODN](/panoetic/wiki/wiki/Getting-ODIN)
