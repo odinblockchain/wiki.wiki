@@ -15,4 +15,16 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
 
 ## ODIN Communities
 
+#### [🐦 Official ODIN Twitter](/panoetic/wiki/wiki/)
+Blurb
+
+#### [🤖 Official ODIN Reddit](/panoetic/wiki/wiki/)
+Blurb
+
+#### [👾 Official ODIN Discord](/panoetic/wiki/wiki/)
+Blurb
+
+#### [📫 Official ODIN Telegram](/panoetic/wiki/wiki/)
+Blurb
+
 ## Support
