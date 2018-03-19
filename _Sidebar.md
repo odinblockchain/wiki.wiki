@@ -11,7 +11,7 @@
 - ~~[Future Governance](/panoetic/wiki/wiki/Future-Governance)~~ Stub
 
 ## Infrastructure
-- ~~[Mining ODIN](/panoetic/wiki/wiki/Mining-ODIN)~~ Stub
+- [Mining ODIN](/panoetic/wiki/wiki/Mining-ODIN)
 - ~~[Masternodes](/panoetic/wiki/wiki/ODIN-Masternodes)~~ Stub
 - ~~[Clients](/panoetic/wiki/wiki/ODIN-Clients)~~ Stub
 
