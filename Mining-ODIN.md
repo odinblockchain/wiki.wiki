@@ -10,8 +10,11 @@ Forging is very similar to Mining in terms of the outcome. Both forging and mini
 ## Forging or Mining?
 While the title of this page says _Mining ODIN_, ODIN is actually **forged**. This is because ODIN uses the **Proof-of-Stake** consensus model which _validators_ generate a new block through. In the most general sense and to help direct visitors to the most correct page relating to what they may want to learn about, this page title uses the general term.
 
+#### [› Read more about the ODIN Consensus model](/panoetic/wiki/wiki/Blockchain-Consensus)
+
 ## How Forging works with ODIN
 * Stub! Explain the algorithm ODIN blockchain uses
 
 ## Forging Rewards with ODIN
 * Stub! Explain the reward mechanism in place for ODIN blockchain
+* Stub! Explain how to make machine/client eligible to forge
