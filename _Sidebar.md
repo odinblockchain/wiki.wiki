@@ -7,17 +7,17 @@
 
 ## Foundation/Org
 - ~~[About](/panoetic/wiki/wiki/ODIN-Introduction)~~ Stub
-- ~~[Current Governance](/panoetic/wiki/wiki/Current-Governance)~~ Stub
+- ~~[Current Governance](/panoetic/wiki/wiki/Current-Governance)~~ WIP
 - ~~[Future Governance](/panoetic/wiki/wiki/Future-Governance)~~ Stub
 
 ## Infrastructure
 - [Mining ODIN](/panoetic/wiki/wiki/Mining-ODIN)
 - ~~[Masternodes](/panoetic/wiki/wiki/ODIN-Masternodes)~~ Stub
-- ~~[Clients](/panoetic/wiki/wiki/ODIN-Clients)~~ Stub
+- ~~[Clients](/panoetic/wiki/wiki/ODIN-Clients)~~ WIP
 
 ## Blockchain
 - ~~[About ODIN](/panoetic/wiki/wiki/Blockchain-Summary)~~ Stub
-- ~~[Consensus Details](/panoetic/wiki/wiki/Blockchain-Consensus)~~ Stub
+- ~~[Consensus Details](/panoetic/wiki/wiki/Blockchain-Consensus)~~ WIP
 - ~~[Blockchain Specs](/panoetic/wiki/wiki/Blockchain-Spec)~~ Stub
 
 ## Development
