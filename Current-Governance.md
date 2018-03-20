@@ -1,1 +1,26 @@
-Stub
+# Current Governance Structure
+ 
+## The ODIN Foundation
+The foundation aims to facilitate the key features of the ODIN Ecosystem: **Developer value**, **User value**, and **Coin holder value**. The foundation will aim for the implementation of best practices and strategies that will lead to a sustainable and scalable decentralised platform built upon on the ODIN Blockchain. As this underlaying infrastructure is created and ecosystem evolves, the governance will evolve as well.
+
+#### [› Read more about the Future Governance](/panoetic/wiki/wiki/Future-Governance)
+
+## Core Team
+* Stub! Review current core team members
+
+
+### Technology Lead
+
+#### Responsibilities
+Hiring, planning, timing roadmaps, feature prioritisation, and setting tech goals. They will govern the Architecture, Utility, Blockchain, and UX/UI direction of core assets.
+
+#### Structure
+![Tech-Chart](https://odn-platform.nyc3.digitaloceanspaces.com/tech-tree.png)
+
+### Community Lead
+
+#### Responsibilities
+Communicating the vision, maintaining two-way communication, public relations, community maintenance, and community outreach.
+
+#### Structure
+![Community-Chart](https://odn-platform.nyc3.digitaloceanspaces.com/community-tree.png)
