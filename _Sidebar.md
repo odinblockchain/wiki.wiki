@@ -8,7 +8,7 @@
 ## Foundation/Org
 - ~~[About](/panoetic/wiki/wiki/ODIN-Introduction)~~ Stub
 - ~~[Current Governance](/panoetic/wiki/wiki/Current-Governance)~~ WIP
-- ~~[Future Governance](/panoetic/wiki/wiki/Future-Governance)~~ Stub
+- ~~[Future Governance](/panoetic/wiki/wiki/Future-Governance)~~ WIP
 
 ## Infrastructure
 - ~~[Mining ODIN](/panoetic/wiki/wiki/Mining-ODIN)~~ WIP
