@@ -12,7 +12,7 @@
 
 ## Infrastructure
 - [Mining ODIN](/panoetic/wiki/wiki/Mining-ODIN)
-- ~~[Masternodes](/panoetic/wiki/wiki/ODIN-Masternodes)~~ Stub
+- ~~[Masternodes](/panoetic/wiki/wiki/ODIN-Masternodes)~~ WIP
 - ~~[Clients](/panoetic/wiki/wiki/ODIN-Clients)~~ WIP
 
 ## Blockchain
