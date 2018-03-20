@@ -16,7 +16,7 @@
 - ~~[Clients](/panoetic/wiki/wiki/ODIN-Clients)~~ WIP
 
 ## Blockchain
-- ~~[About ODIN](/panoetic/wiki/wiki/Blockchain-Summary)~~ Stub
+- [About ODIN](/panoetic/wiki/wiki/Blockchain-Summary)
 - ~~[Consensus Details](/panoetic/wiki/wiki/Blockchain-Consensus)~~ WIP
 - ~~[Blockchain Specs](/panoetic/wiki/wiki/Blockchain-Spec)~~ WIP
 
