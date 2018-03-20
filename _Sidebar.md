@@ -18,11 +18,11 @@
 ## Blockchain
 - ~~[About ODIN](/panoetic/wiki/wiki/Blockchain-Summary)~~ Stub
 - ~~[Consensus Details](/panoetic/wiki/wiki/Blockchain-Consensus)~~ WIP
-- ~~[Blockchain Specs](/panoetic/wiki/wiki/Blockchain-Spec)~~ Stub
+- ~~[Blockchain Specs](/panoetic/wiki/wiki/Blockchain-Spec)~~ WIP
 
 ## Development
-- ~~Contributing~~ WIP
-- ~~Ongoing Projects~~ WIP
+- ~~Contributing~~ Stub
+- ~~Ongoing Projects~~ Stub
 
 ## [ΩDIN Ecosystem (ΩE)](/panoetic/wiki/wiki/OE-ODIN-Ecosystem)
 - [ODIN Decentralised Platform (ΩDP)](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
@@ -31,11 +31,11 @@
 - [ODIN Decentralised Repository (ΩDR)](/panoetic/wiki/wiki/ODR-ODIN-Decentralised-Repository)
 
 ## [ΩDIN Platform (ΩDP)](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
-- [ODIN Identity (ΩID)](/panoetic/wiki/wiki/OID-ODIN-Identity)
-- [ODIN Smart Contracts (ΩSC)](/panoetic/wiki/wiki/OSC-ODIN-Smart-Contract)
-- [ODIN Token Platform (ΩTP)](/panoetic/wiki/wiki/OTP-ODIN-Tokenization-Platform)
-- [ODIN Decentralised Exchange (ΩDEX)](/panoetic/wiki/wiki/ODEX-ODIN-Decentralised-EXchange)
-- [ODIN Payment Solution (ΩPS)](/panoetic/wiki/wiki/OPS-ODIN-Payment-Solution)
+- ~~[ODIN Identity (ΩID)](/panoetic/wiki/wiki/OID-ODIN-Identity)~~ Stub
+- ~~[ODIN Smart Contracts (ΩSC)](/panoetic/wiki/wiki/OSC-ODIN-Smart-Contract)~~ Stub
+- ~~[ODIN Token Platform (ΩTP)](/panoetic/wiki/wiki/OTP-ODIN-Tokenization-Platform)~~ Stub
+- ~~[ODIN Decentralised Exchange (ΩDEX)](/panoetic/wiki/wiki/ODEX-ODIN-Decentralised-EXchange)~~ Stub
+- ~~[ODIN Payment Solution (ΩPS)](/panoetic/wiki/wiki/OPS-ODIN-Payment-Solution)~~ Stub
 
 ## [ΩDIN Applications (ΩDA)](/panoetic/wiki/wiki/ODA-ODIN-Decentralised-Applications)
 - [ODIN Secure Messenger (ΩSM)](/panoetic/wiki/wiki/OSM-ODIN-Secure-Messenger)
