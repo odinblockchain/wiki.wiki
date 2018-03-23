@@ -33,4 +33,7 @@ Blurb
 #### [📫 Official ODIN Telegram](/panoetic/wiki/wiki/)
 Blurb
 
+#### [📫 Official ODIN Slack](/panoetic/wiki/wiki/)
+Blurb
+
 ## Support
