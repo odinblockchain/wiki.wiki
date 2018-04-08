@@ -39,5 +39,6 @@
 
 ## [ΩDIN Applications (ΩDA)](/panoetic/wiki/wiki/ODA-ODIN-Decentralised-Applications)
 - [ODIN Secure Messenger (ΩSM)](/panoetic/wiki/wiki/OSM-ODIN-Secure-Messenger)
+- [Messenger Prototype Webapp](/panoetic/wiki/wiki/Messenger-Prototype-Webapp)
 
 ## [ΩDIN Extensions (ΩDE)](/panoetic/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
