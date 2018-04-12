@@ -30,190 +30,32 @@ The modules that have currently been developed within this MessengerPrototype ar
 #### AppCore.Overview
 The **AppCore** module serves as a primary container of core functionality for this application. This includes the ability to alter the Application Header, show a Modal/Popup window, and a simple Identity service. Services that can affect or control the Application as a whole should be within AppCore.
 
-#### AppCore.Services
-<details>
-  <summary>AppHeaderService</summary>
-  
-  ##### `setAppHeader(headerOpts {})`
-  The Application Header options are reset to default values upon navigation to a new view.
-
-  ##### `(Observable) showNoticeModal(modalOpts {})`
-  Display a notice modal window which will require the user to click "Ok" to continue. The selection can be observed and acted on by the caller.
-
-  ```
-  headerOpts = {
-    (String) title: '', // Application Title
-    (Boolean) showBackAction: false, //Show/hide the "Go Back" icon
-    (Boolean) showMenuAction: false, // Show/hide "Dotted Menu" icon
-    (Object[]) actions: [] // Collection of action objects
-  }
-  
-  action = {
-    (String) label: '', // Label for action
-    (String) link: '' // Changes view to this link when clicked
-  }
-  ```
-
-</details>
-<details>
-  <summary>AppModalService</summary>
-  
-  ##### `(Observable) showConfirmModal(modalOpts {})`
-  Display a confirmation modal window which will require the user to choose an option of either "Yes" or "No". The selection can be observed and acted on by the caller.
-
-  ##### `(Observable) showNoticeModal(modalOpts {})`
-  Display a notice modal window which will require the user to click "Ok" to continue. The selection can be observed and acted on by the caller.
-
-  ```
-  modalOpts = {
-    (String) title: '', // Modal window title
-    (String) body: '' // Modal window body content
-  }
-  ```
-
-</details>
-<details>
-  <summary>AppNotificationService</summary>
-  
-  ##### `displayNotification(options {})`
-  Display a notification on the bottom of the Application which will disappear automatically after 5 seconds.
-
-  ```
-  options = {
-    (String) body: '' // Notification body content
-  }
-  ```
-
-</details>
-<details>
-  <summary>IdentityService</summary>
-  
-  ##### `personalKey`
-  A static key associated to the user of the Application.
-  
-  ##### `personalName`
-  A static name associated to the user of the Application.
-</details>
+[Learn More](/panoetic/wiki/wiki/Messenger-Prototype---Module---App-Core)
 
 ### :// AppHelpers
 
 #### AppHelpers.Overview
 The **AppHelpers** module is aimed to be used for reusable components and utility functions.
 
-#### AppHelpers.Components
-<details>
-  <summary>LoadingComponent</summary>
-  
-  ##### `<app-loading></app-loading>`
-  This is a simple component that displays "Loading" text and is used in numerous views to let the user know visually that their action is loading. Keeping a reusable component allows future design enhancements to only need to occur in one place.
-</details>
+[Learn More](/panoetic/wiki/wiki/Messenger-Prototype---Module---App-Helpers)
 
 ### :// Feedback
 
 #### Feedback.Overview
 The **Feedback** module serves as the gateway for accepting user input. As an open-source, user-centric Messenger Prototype, this module allows direct engagement from the end user allowing them to provide ideas, questions, or constructive critisism.
 
-#### Feedback.Services
-<details>
-  <summary>FeedbackService</summary>
-  
-  ##### `(Observable) fetchFeedbackTypes$()`
-  Fetches available feedback types/categories that an end user can submit feedback to. Returns an array of FeedbackType objects. This can be observed by the caller to act upon the result.
-
-  ##### `(Observable) postFeedback$(feedback Feedback{})`
-  Submits a Feedback object to be saved externally.
-
-  ```
-  Feedback = {
-    (String) type: '', // The unique key for a Feedback Type
-    (String) subject: '', // Optional. The subject of their feedback
-    (String) body: '', // The feedback body
-  }
-  
-  FeedbackType = {
-    (String) name: '', // Name of the feedback type / category
-    (String) id: '' // Unique identifier of the feedback type / category
-  }
-  ```
-
-</details>
+[Learn More](/panoetic/wiki/wiki/Messenger-Prototype---Module---Feedback)
 
 ### :// Messenger
 
 #### Messenger.Overview
 The **Messenger** module is a core module within this MessengerPrototype application. Currently, all messages and contacts are mocked. Automated mocked responses are sent back to the user after a successful message has been sent.
 
-#### Messenger.Services
-<details>
-  <summary>MessengerService</summary>
-  
-  ##### `(Observable) sendMessage$(contactId: String, message: String, ?attachment: Mixed)`
-  Observable and will return the generated `Message` object upon a successful message delivery.
-  
-  ##### `(Observable) createContact$(contact: Contact)`
-  Observable and will return the newly created contact information if the contact was saved successfully.
-
-  ##### `(Observable) fetchContacts$()`
-  Observable and will return a collection of Contacts.
-  
-  ##### `(Observable) fetchContact$(contactId: String)`
-  Observable and will return a specific contact based on a passed `contactId`. Will return `false` if no contact matches.
-  
-  ##### `(Observable) fetchContactMessages$(contactId: String)`
-  Observable and will return messages for a specific contact based on a passed `contactId`. Will return `false` if no contact matches.
-  
-  ##### `(Observable) saveContact$(contact: Contact)`
-  Observable and will return the updated contact information if the passed `Contact` exists and was updated successfully. Will return `false` if no contact matches.
-  
-  ##### `(Observable) deleteContact$(contact: Contact)`
-  Observable and will return `true` if the passed `Contact` exists and was successfully deleted. Will return `false` if no contact matches.
-
-  ```
-  Contact = {
-    (String) name: '', // The name for a contact
-  }
-  
-  Message = {
-    (String) contactId: '', // The unique ID of a contact the message was sent to
-    (String) senderId: '', // The unique ID of the sender the message was sent from
-    (String) body: '', // The body of the message
-    (Object) attachment: {} // Optional. An attachment to append to the message
-  }
-  ```
-
-</details>
+[Learn More](/panoetic/wiki/wiki/Messenger-Prototype---Module---Messenger)
 
 ### :// Wallet
 
 #### Wallet.Overview
 The **Wallet** module is a core module within this MessengerPrototype application. This prototype wallet initialises with two Addresses and one sample Transaction. All payment requests are routed to the Wallet Service where authorisation must granted by the user to confirm the transaction.
 
-#### Wallet.Services
-<details>
-  <summary>WalletService</summary>
-  
-  ##### `(Observable) fetchWallet$()`
-  Observable and will return the active wallet used within the MessengerPrototype application.
-  
-  ##### `(Observable) sendTransaction$(sendTo: String, amount: Number)`
-  Observable and will return `true` if the transaction is valid, and is confirmed by the user via the [Confirmation Modal](/panoetic/wiki/wiki/Messenger-Prototype-Webapp/#displaynotificationoptions-). Returns `false` if the transaction is rejected.
-
-  ```
-  Wallet = {
-    (Address[]) addresses: [], // A collection of Addresses
-    (Transaction[]) transactions: [] // A collection of Transactions
-  }
-  
-  Address = {
-    (String) label: '', // A custom label for this address
-    (Number) balance: 0, // The balance for this address
-  }
-  
-  Transaction = {
-    (String) fromPublicKey: '', // The public key of the sender
-    (String) toPublicKey: '', // The public key of the recipient
-    (Number) amount: 0, // The amount sent in the transaction
-  }
-  ```
-
-</details>
+[Learn More](/panoetic/wiki/wiki/Messenger-Prototype---Module---Wallet)
