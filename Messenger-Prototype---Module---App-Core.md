@@ -31,10 +31,13 @@ MenuAction = {
 #### Methods
 ```
 AppModalService.showConfirmModal(options: ModalOptions{}) : Observable
-// Display a confirmation modal window which will require the user to choose an option of either "Yes" or "No". // The selection can be observed and acted on by the caller.
+// Display a confirmation modal window which will require the user to 
+// choose an option of either "Yes" or "No".
+// The selection can be observed and acted on by the caller.
 
 AppModalServiceshowNoticeModal(options: ModalOptions{}) : Observable
-// Display a notice modal window which will require the user to click "Ok" to continue.
+// Display a notice modal window which will require the user to click
+// "Ok" to continue.
 // The selection can be observed and acted on by the caller.
 ```
 
