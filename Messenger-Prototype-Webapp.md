@@ -8,6 +8,9 @@ Alongside this SPA, there will be sufficient documentation demonstrating the com
 
 The idea here is to push for a collaborative community within ODIN where one solution could provide multiple uses for other problems. This will lead to our planned decentralised organisation where developers and third-parties can work collectively on building a robust platform utilising both on-chain and off-chain technology.
 
+#### Notice --
+This SPA is a working **Prototype**. As such, all messages, transactions, and activity are fake/mocked and stored locally on your browser. The available features and interface design may change with or without notice, but we appreciate and encourage any feedback you have!
+
 ## Prototype SPA Framework
 ### Overview
 This Prototype SPA has been developed on [Angular2](https://angular.io/). Angular is a JavaScript framework for dynamic web applications. Angular allows for the dissemination of code by forming it into a pattern known as Model-View-Controller ("**MVC**"). The MVC pattern pushes for better code reusability, code maintenance, and data abstraction.
