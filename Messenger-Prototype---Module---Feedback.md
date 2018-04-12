@@ -1,29 +1,33 @@
-### :// Feedback
+# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/panoetic/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: Feedback
 
-#### Feedback.Overview
-The **Feedback** module serves as the gateway for accepting user input. As an open-source, user-centric Messenger Prototype, this module allows direct engagement from the end user allowing them to provide ideas, questions, or constructive critisism.
+## Feedback.Overview
+The Feedback module serves as the gateway for accepting user input. As an open-source, user-centric Messenger Prototype, this module allows direct engagement from the end user allowing them to provide ideas, questions, or constructive critisism.
 
-#### Feedback.Services
-<details>
-  <summary>FeedbackService</summary>
-  
-  ##### `(Observable) fetchFeedbackTypes$()`
-  Fetches available feedback types/categories that an end user can submit feedback to. Returns an array of FeedbackType objects. This can be observed by the caller to act upon the result.
+## Feedback.Services
 
-  ##### `(Observable) postFeedback$(feedback Feedback{})`
-  Submits a Feedback object to be saved externally.
+### FeedbackService
+#### Methods
+```
+FeedbackService.fetchFeedbackTypes$() : Observable
+// Fetches available feedback types/categories that an end
+// user can submit feedback to.
+// Observable, and returns an array of FeedbackType objects.
 
-  ```
-  Feedback = {
-    (String) type: '', // The unique key for a Feedback Type
-    (String) subject: '', // Optional. The subject of their feedback
-    (String) body: '', // The feedback body
-  }
-  
-  FeedbackType = {
-    (String) name: '', // Name of the feedback type / category
-    (String) id: '' // Unique identifier of the feedback type / category
-  }
-  ```
+FeedbackService.postFeedback$(feedback Feedback{}) : Observable
+// Submits a Feedback object to be saved externally.
+// Observable, and returns true/false based on success of saved feedback.
+```
 
-</details>
+#### Models
+```
+FeedbackType = {
+  (String) name: '', // Name of the feedback type / category
+  (String) id: '' // Unique identifier of the feedback type / category
+}
+
+Feedback = {
+  (String) type: '', // The unique key for a Feedback Type
+  (String) subject: '', // Optional. The subject of their feedback
+  (String) body: '', // The feedback body
+}
+```
