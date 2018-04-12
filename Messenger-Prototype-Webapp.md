@@ -35,7 +35,7 @@ The modules that have currently been developed within this MessengerPrototype ar
 ### [:// Feedback](/panoetic/wiki/wiki/Messenger-Prototype---Module---Feedback)
 > The **Feedback** module serves as the gateway for accepting user input. As an open-source, user-centric Messenger Prototype, this module allows direct engagement from the end user allowing them to provide ideas, questions, or constructive critisism.
 
-### [:// Messenger]((/panoetic/wiki/wiki/Messenger-Prototype---Module---Messenger))
+### [:// Messenger](/panoetic/wiki/wiki/Messenger-Prototype---Module---Messenger)
 > The **Messenger** module is a core module within this MessengerPrototype application. Currently, all messages and contacts are mocked. Automated mocked responses are sent back to the user after a successful message has been sent.
 
 ### [:// Wallet](/panoetic/wiki/wiki/Messenger-Prototype---Module---Wallet)
