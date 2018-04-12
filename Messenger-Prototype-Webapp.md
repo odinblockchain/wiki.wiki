@@ -1,6 +1,6 @@
 
 # MessengerPrototype SPA
-###### v0.1.0 (Prototype)
+###### v0.1.x (Prototype)
 ---
 The MessengerPrototype Single Page Application ("**SPA**") serves as a baseline framework and interface design for the planned ODIN Messenger that will be developed natively on Android and iOS. While this web-based application may never be a fully running messenger / wallet, it will serve the community and internal developers allowing rapid design adjustments and push for open community feedback.
 
