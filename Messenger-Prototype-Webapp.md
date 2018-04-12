@@ -12,8 +12,6 @@ The idea here is to push for a collaborative community within ODIN where one sol
 ### Overview
 This Prototype SPA has been developed on [Angular2](https://angular.io/). Angular is a JavaScript framework for dynamic web applications. Angular allows for the dissemination of code by forming it into a pattern known as Model-View-Controller ("**MVC**"). The MVC pattern pushes for better code reusability, code maintenance, and data abstraction.
 
-Each Module within the MessengerPrototype 
-
 ### Development
 The MessengerPrototype SPA is available publically on our Github Repository. **LINK HERE**. Feel free to fork and/or star our project to see how you can contribute your ideas! Issues and Pull-Requests can be opened and will be reviewed internally.
 
