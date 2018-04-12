@@ -1,4 +1,4 @@
-# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: Module :: AppCore
+# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/panoetic/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: AppCore
 
 ## AppCore.Overview
 The **AppCore** module serves as a primary container of core functionality for this application. This includes the ability to alter the Application Header, show a Modal/Popup window, and a simple Identity service. Services that can affect or control the Application as a whole should be within AppCore.
