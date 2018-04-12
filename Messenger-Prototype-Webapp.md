@@ -15,13 +15,12 @@ This SPA is a working **Prototype**. As such, all messages, transactions, and ac
 ### Overview
 This Prototype SPA has been developed on [Angular2](https://angular.io/). Angular is a JavaScript framework for dynamic web applications. Angular allows for the dissemination of code by forming it into a pattern known as Model-View-Controller ("**MVC**"). The MVC pattern pushes for better code reusability, code maintenance, and data abstraction.
 
-### Development
+### Contributing
 The MessengerPrototype SPA is available publically on our Github Repository. **LINK HERE**. Feel free to fork and/or star our project to see how you can contribute your ideas! Issues and Pull-Requests can be opened and will be reviewed internally.
 
-For information on how to setup the MessengerPrototype SPA locally on your computer, please view the **README** file on the Github Repository. **LINK HERE**.
+For information on how to setup the MessengerPrototype SPA locally on your computer, please view the **README** file on the Github Repository.
 
-### Contributing
-Please follow the guidelines listed in the MessengerPrototype SPA README which can be found on its Github Repository. **LINK HERE**. These wiki pages should also reflect the most up to date information about new modules, or adjustments to the existing codebase.
+When contributing, please follow the guidelines listed in the MessengerPrototype SPA README which can be found on its Github Repository. **LINK HERE**. These wiki pages should also reflect the most up to date information about new modules, or adjustments to the existing codebase.
 
 ### Feedback
 Your comments and questions are welcomed! Feel free to bring up a discussion about this project or documentation within the Github Repo **LINK HERE** or on our **#Development** channel in our Discord Server.
