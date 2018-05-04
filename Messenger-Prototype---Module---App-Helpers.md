@@ -1,4 +1,4 @@
-# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/panoetic/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: AppHelpers
+# [MessengerPrototype](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: AppHelpers
 
 ## AppHelpers.Overview
 The **AppHelpers** module is aimed to be used for reusable components and utility functions.
