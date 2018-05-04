@@ -4,7 +4,7 @@ ODIN utilises an alternative method for proving consensus through nodes ("**Vali
 ## Masternodes
 * Stub! Brief overview of Masternodes
 
-#### [› Read more about Masternodes on the ODIN Ecosystem](/panoetic/wiki/wiki/ODIN-Masternodes)
+#### [› Read more about Masternodes on the ODIN Ecosystem](/odinblockchain/wiki/wiki/ODIN-Masternodes)
 
 ## Block Rewards
 When a block is forged, the validator receives a reward that follows a supply model built within the ODIN blockchain that can be seen as an interest rate based on the validator's staking balance along with any transaction fees. The reward is a coin generation which slowly increases the supply of ODIN over time.
