@@ -20,14 +20,14 @@ The OE is founded with respect to the following core values:
 ### ODIN Decentralised Platform ("**ODP**")
 A layer of open source infrastructure supporting technologies, including: The ODIN blockchain, the ODIN PoS coin (ODIN), and the ODIN decentralised repository ("**ODR**").
 
-#### [› Read More on ODP](/panoetic/wiki/wiki/ODP-ODIN-Decentralised-Platform)
+#### [› Read More on ODP](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
 
 ### ODIN Decentralised Apps ("**ODA**")
 Applications that rely on the ODP as infrastructure and offer user-level value. ODAs should be able to connect to each other. The OSM is an example of an ODA.
 
-#### [› Read More on ODA](/panoetic/wiki/wiki/ODA-ODIN-Decentralised-Applications)
+#### [› Read More on ODA](/odinblockchain/wiki/wiki/ODA-ODIN-Decentralised-Applications)
 
 ### ODIN Decentralised Extensions ("**ODE**")
 ODEs provide function within the context of an existing ODA, thus extending the usability or feature list to one's own implementation.
 
-#### [› Read More on ODE](/panoetic/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
+#### [› Read More on ODE](/odinblockchain/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
