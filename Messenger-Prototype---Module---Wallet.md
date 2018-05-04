@@ -1,4 +1,4 @@
-# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/panoetic/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: Wallet
+# [MessengerPrototype](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: Wallet
 
 ## Wallet.Overview
 The Wallet module is a core module within this MessengerPrototype application. This prototype wallet initialises with two Addresses and one sample Transaction. All payment requests are routed to the Wallet Service where authorisation must granted by the user to confirm the transaction.
