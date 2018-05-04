@@ -6,4 +6,4 @@ This functionality will help reinforce sub-communities, mostly developer and fan
 
 Potential ODE examples, within the context of the OSM app could be emoji sets, custom skins, chat machine translation, etc.
 
-#### [› Read more about the OSM](/panoetic/wiki/wiki/OSM-ODIN-Secure-Messenger)
+#### [› Read more about the OSM](/odinblockchain/wiki/wiki/OSM-ODIN-Secure-Messenger)
