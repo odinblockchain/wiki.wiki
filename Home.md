@@ -17,23 +17,23 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
   * MUST contain an initial commit message, as well as major revisions, to provide context as to what was done;
   * OPTIONALLY include an Author stamp for contribution tracking or if a member of the ODIN Ecosystem needs to get in contact with you: `<!--*Name Surname*, Github username, **email@domain** and/or other contact methods-->`
 * Contributors:
-  * MUST have read and accepted the [CC0 Licensing](/panoetic/wiki/wiki/CC0-License) attributed to all contributions made to this Technical Wiki
+  * MUST have read and accepted the [CC0 Licensing](/odinblockchain/wiki/wiki/CC0-License) attributed to all contributions made to this Technical Wiki
 
 ## ODIN Communities
 
-#### [🐦 Official ODIN Twitter](/panoetic/wiki/wiki/)
+#### [🐦 Official ODIN Twitter](/odinblockchain/wiki/wiki/)
 Blurb
 
-#### [🤖 Official ODIN Reddit](/panoetic/wiki/wiki/)
+#### [🤖 Official ODIN Reddit](/odinblockchain/wiki/wiki/)
 Blurb
 
-#### [👾 Official ODIN Discord](/panoetic/wiki/wiki/)
+#### [👾 Official ODIN Discord](/odinblockchain/wiki/wiki/)
 Blurb
 
-#### [📫 Official ODIN Telegram](/panoetic/wiki/wiki/)
+#### [📫 Official ODIN Telegram](/odinblockchain/wiki/wiki/)
 Blurb
 
-#### [📫 Official ODIN Slack](/panoetic/wiki/wiki/)
+#### [📫 Official ODIN Slack](/odinblockchain/wiki/wiki/)
 Blurb
 
 ## Support
