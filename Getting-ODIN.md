@@ -8,8 +8,8 @@ If you are interested in obtaining your first ODIN you can:
 * Staking your ODIN balance through our ODIN-QT Wallet
   * This requires an ODIN balance to start with
 
-#### [› Learn more about our available Wallets/Clients](/panoetic/wiki/wiki/ODIN-Clients)
-#### [› Learn more about staking](/panoetic/wiki/wiki/Blockchain-Consensus)
+#### [› Learn more about our available Wallets/Clients](/odinblockchain/wiki/wiki/ODIN-Clients)
+#### [› Learn more about staking](/odinblockchain/wiki/wiki/Blockchain-Consensus)
 
 ## Supported Cryptocurrency Exchanges
 ODIN is currently available on the following exchanges and is traded with the ODIN ticker symbol:
