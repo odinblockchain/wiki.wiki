@@ -3,7 +3,7 @@
 ## The ODIN Foundation
 The foundation aims to facilitate the key features of the ODIN Ecosystem: **Developer value**, **User value**, and **Coin holder value**. The foundation will aim for the implementation of best practices and strategies that will lead to a sustainable and scalable decentralised platform built upon on the ODIN Blockchain. As this underlaying infrastructure is created and ecosystem evolves, the governance will evolve as well.
 
-#### [› Read more about the Future Governance](/panoetic/wiki/wiki/Future-Governance)
+#### [› Read more about the Future Governance](/odinblockchain/wiki/wiki/Future-Governance)
 
 ## Core Team
 * Stub! Review current core team members
