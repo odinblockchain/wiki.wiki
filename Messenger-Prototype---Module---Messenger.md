@@ -1,4 +1,4 @@
-# [MessengerPrototype](/panoetic/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/panoetic/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: Messenger
+# [MessengerPrototype](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp) :: [Module](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp#prototype-modules) :: Messenger
 
 ## Messenger.Overview
 The Messenger module is a core module within this MessengerPrototype application. Currently, all messages and contacts are mocked. Automated mocked responses are sent back to the user after a successful message has been sent.
