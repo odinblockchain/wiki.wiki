@@ -27,6 +27,7 @@ PoSv3 was developed by Pavel Vasin and implemented in the Blackcoin project. It 
 
 ##### Resources:
 [Blackcoin Project](https://blackcoin.org/)
+
 [Blackcoin PoS v3.0 Whitepaper](https://bravenewcoin.com/assets/Whitepapers/Blackcoin-POS-3.pdf)
 
 #### Dark Gravity Wave (*"DGW"*) v3.0
