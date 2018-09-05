@@ -11,7 +11,7 @@
 | Algorithm               | NIST5                  |
 | PoW Difficulty Algorithm| Dark Gravity Wave v3.0 |
 | PoS Difficulty Algorithm| Blackcoin PoS v3.0     |
-| Consensus Model         | PoS                    |
+| Consensus Model         | PoS (after block 7500) |
 | Staking Return          | XX%                    |
 | Block Time              | 90 Seconds             |
 | Confirmation            | 6 Blocks (~9 Minutes)  |
