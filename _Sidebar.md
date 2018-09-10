@@ -3,6 +3,7 @@
 - [Getting ODN](/odinblockchain/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
+- [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
 - [CC0 License](/odinblockchain/wiki/wiki/CC0-License)
 
 ## Foundation/Org
