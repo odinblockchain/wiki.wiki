@@ -4,6 +4,7 @@
    * [VPS Remote Wallet Install](https://github.com/odinblockchain/wiki/wiki/_new#vps-remote-wallet-install)
 * [Configuration of your Masternode](https://github.com/odinblockchain/wiki/wiki/_new#configuration-cont)
 * [Start your Masternode](https://github.com/odinblockchain/wiki/wiki/_new#start-your-masternode)
+* [FAQ](https://github.com/odinblockchain/wiki/wiki/ODIN-Masternode-Setup-Guide/_edit#faq)
 
 ### Introduction
 This guide is for a single masternode, on a Ubuntu 16.04 64bit server (VPS) running headless and will be controlled from the wallet on your local computer (Control wallet). The wallet on the VPS will be referred to as the Remote wallet.
@@ -20,6 +21,7 @@ A unique IP address for your VPS / Remote wallet
 (For security reasons, you are going to need a different IP for each masternode you plan to host)
 
 The basic reasoning for these requirements is that you are allowed to keep your ODIN safely in your own, local wallet, while your Masternode is hosted remotely in a secure fashion.
+
 
 ### Configuration
 Note: The auto zODIN minter should be disabled during this setup to prevent auto-minting of your masternode collateral. BEFORE unlocking your wallet, you can disable auto-minting in the control wallet option menu.
@@ -56,6 +58,7 @@ Find masternode.conf and add the following line to it:
 
 Substitute it with your own values and without the “<>”s
 
+
 ### VPS Remote wallet install
 7) Install the latest version of the ODIN wallet onto your masternode. The latest version can be found here: 
 https://github.com/**_INSERT PROPER URL_**
@@ -89,6 +92,7 @@ https://github.com/**_INSERT PROPER URL_**
 `CTRL+C`
  to exit / stop the wallet then continue to step 8
 
+
 ### Configuration Cont.
 8) Now on the masternodes, find the PIVX data directory here.(Linux: ~/.pivx)
 
@@ -116,6 +120,7 @@ Make sure to replace rpcuser and rpcpassword with your own.
 then 
 `:wq!`
 then press enter
+
 
 ### Start your masternode
 11. Finally, you need to start the following in this order:
@@ -167,6 +172,10 @@ You should see something like:
 Congratulations! You have successfully created your masternode!
 
 Now the masternode setup is complete, you are safe to remove “enablezeromint=0” from the ODIN.conf file of the control wallet.
+
+***
+
+### FAQ
 
 Tearing down a Masternode
 > 1) How do I stop running MN1 on my VPS hoster and delete MN1 from my ‘ODIN Core – Wallet’?
