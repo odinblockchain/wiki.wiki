@@ -1,9 +1,9 @@
 Provision an instance, we recommend Ubuntu 16.04 LTS (Sept 2018)
 
 ### DigitalOcean
-* Setup an [SSH key](https://cloud.digitalocean.com/account/security)
+* Setup an [SSH key] with DigitalOcean(https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 * [Create](https://cloud.digitalocean.com/droplets/new) -> Droplets
-* Distributions, Ubuntu 16.04 x64
+* Distributions, Select Ubuntu 16.04 x64
 * Select region and ensure an SSH key is added to the created instance.
 
 SSH to root@your.droplet.ip and run the following on the command line
