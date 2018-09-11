@@ -1,5 +1,8 @@
-Provision an instance, we recommend Ubuntu 16.04 LTS;
+Provision an instance, we recommend Ubuntu 16.04 LTS (Sept 2018)
 
+* [Create](https://cloud.digitalocean.com/droplets/new) -> Droplets
+* Distributions, Ubuntu 16.04
+* Select region and ensure an [SSH key](https://cloud.digitalocean.com/account/security) is setup and added to the created instance.
 
 Run the following on the command line
 ```
