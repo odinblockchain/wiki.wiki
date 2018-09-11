@@ -6,6 +6,6 @@ A Masternode is a server that plays a part in ensuring the integrity of a coin n
 A Masternode is a cryptocurrency full node (computer wallet) that supports the network by hosting an entire copy of the coin’s ledger in real time. In return, the Masternode will receive crypto coins as a reward
 
 ## What is the purpose of Masternodes?
-## Brief summary of the different Masternode tiers, what role each might play, how one can be eligible for each tier
+
 
 #### [› Masternode Installation](/odinblockchain/wiki/wiki/Masternode-Installation)
