@@ -5,7 +5,7 @@ Provision an instance, we recommend Ubuntu 16.04 LTS (Sept 2018)
 * Distributions, Ubuntu 16.04
 * Select region and ensure an [SSH key](https://cloud.digitalocean.com/account/security) is setup and added to the created instance.
 
-Run the following on the command line
+SSH to root@your.droplet.ip and run the following on the command line
 ```
 apt-get update
 apt-get dist-upgrade -y
