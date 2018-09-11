@@ -1,14 +1,15 @@
-Masternode Setup GuideHome Support Yourself Guides Masternode Setup Guide
-Contents
-Introduction
-Configuration of your control wallet
-VPS remote wallet install
-Configuration of your Masternode
-Start your Masternode
-Teardown your Masternode
-Introduction
+### Contents
+* [Introduction](https://github.com/odinblockchain/wiki/wiki/_new#introduction)
+* [Configuration of your Control Wallet](https://github.com/odinblockchain/wiki/wiki/_new#configuration)
+   * [VPS Remote Wallet Install](https://github.com/odinblockchain/wiki/wiki/_new#vps-remote-wallet-install)
+* [Configuration of your Masternode](https://github.com/odinblockchain/wiki/wiki/_new#configuration-cont)
+* [Start your Masternode](https://github.com/odinblockchain/wiki/wiki/_new#start-your-masternode)
+
+### Introduction
 This guide is for a single masternode, on a Ubuntu 16.04 64bit server (VPS) running headless and will be controlled from the wallet on your local computer (Control wallet). The wallet on the VPS will be referred to as the Remote wallet.
 You will need your server details for progressing through this guide.
+
+***
 
 First the basic requirements:
 
@@ -20,120 +21,148 @@ A unique IP address for your VPS / Remote wallet
 
 The basic reasoning for these requirements is that you are allowed to keep your ODIN safely in your own, local wallet, while your Masternode is hosted remotely in a secure fashion.
 
-Configuration
+### Configuration
 Note: The auto zODIN minter should be disabled during this setup to prevent auto-minting of your masternode collateral. BEFORE unlocking your wallet, you can disable auto-minting in the control wallet option menu.
 
 1) Using the control wallet, enter the debug console (Tools > Debug console) and type the following command:
-masternode genkey (This will be the Masternode’s privkey. We will use this later.)
+
+`masternode genkey (This will be the Masternode’s privkey. We will use this later.)`
 
 2) Using the control wallet still, enter the following command:
-getaccountaddress chooseAnyNameForYourMasternode
+
+`getaccountaddress chooseAnyNameForYourMasternode`
 
 3) While still in the control wallet, send 25,000 ODIN to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field; The label will auto-populate with the name you chose. Also, make sure this is exactly 25,000 ODIN; No less, no more.)
-– Be absolutely 100% sure that this is copied correctly. Then check it again. We cannot help you if you send 25,000 ODIN to an incorrect address.
+– **Be absolutely 100% sure that this is copied correctly. Then check it again. We cannot help you if you send 25,000 ODIN to an incorrect address.**
 
 4) While still in the control wallet, enter the following command into the console:
-masternode outputs
+
+`masternode outputs`
  (This gets the proof of transaction of sending 25,000)
 
 5) Still on the main computer, go into the ODIN data directory, by default in Windows it’ll be
-%Appdata%/ODIN
+
+`%Appdata%/ODIN`
+
 or Linux
-~
+
+`~`
 
 Find masternode.conf and add the following line to it:
 
- <Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:51472 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
+` <Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:51472 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>`
 
-Example: MN1 31.14.135.27:51472 o92WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh o8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
+`Example: MN1 31.14.135.27:51472 o92WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh o8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1`
 
 Substitute it with your own values and without the “<>”s
 
-VPS Remote wallet install
-7) Install the latest version of the ODIN wallet onto your masternode. The latest version can be found here: https://github.com/**_INSERT PROPER URL_**
-
-Go to your home directory:
-cd ~
-From your home directory, download the latest version from the ODIN GitHub repository:
-wget https://github.com/**_INSERT PROPER URL_**
-The link above is for Ubuntu (or similar), make sure you choose the correct version of the core wallet if you are not using Ubuntu from: 
+### VPS Remote wallet install
+7) Install the latest version of the ODIN wallet onto your masternode. The latest version can be found here: 
 https://github.com/**_INSERT PROPER URL_**
-Unzip and extract:  
-tar -zxvf ODIN-3.1.0.2-x86_64-linux-gnu.tar.gz
-Go to your ODIN 3.0.0 bin directory:
-cd ~/ODIN-3.1.0/bin
-Note: If this is the first time running the wallet in the VPS, you’ll need to attempt to start the wallet 
-./ODINd
+
+1. Go to your home directory:
+
+`cd ~`
+
+2. From your home directory, download the latest version from the PIVX GitHub repository:
+
+`wget https://github.com/**_INSERT CORRECT LINK_**`
+
+* The link above is for Ubuntu (or similar), make sure you choose the correct version of the core wallet if you are not using Ubuntu from: 
+
+`https://github.com/**_INSERT CORRECT LINK_**`
+
+3. Unzip and extract:
+
+`tar -zxvf ODIN-3.1.0.2-x86_64-linux-gnu.tar.gz`
+
+4. Go to your ODIN 3.0.0 bin directory:
+
+`cd ~/ODIN-3.1.0/bin`
+
+5. Note: If this is the first time running the wallet in the VPS, you’ll need to attempt to start the wallet
+
+`./ODINd`
+
  this will place the config files in your ~/.ODIN data directory
-press 
-CTRL+C
+* press 
+`CTRL+C`
  to exit / stop the wallet then continue to step 8
-Configuration Cont.
-8) Now on the Master nodes, find the ODIN data directory here.(Linux: ~/.ODIN)
-cd ~/.ODIN
 
-9) Open the ODIN.conf by typing 
-vi ODIN.conf
- then press i to go into insert mode and make the config look like this:
+### Configuration Cont.
+8) Now on the masternodes, find the PIVX data directory here.(Linux: ~/.pivx)
 
- rpcuser=long random username
-rpcpassword=longer random password
-rpcallowip=127.0.0.1
-server=1
-daemon=1
-logtimestamps=1
-maxconnections=256
-masternode=1
-externalip=your unique public ip address
-masternodeprivkey=Result of Step 1
+`cd ~/.pivx`
+
+9) Open the ODIN.conf by typing
+`vi ODIN.conf`
+ then press `i` to go into insert mode and make the config look like this:
+
+> `rpcuser=long random username`
+> `rpcpassword=longer random password`
+> `rpcallowip=127.0.0.1`
+> `server=1`
+> `daemon=1`
+> `logtimestamps=1`
+> `maxconnections=256`
+> `masternode=1`
+> `externalip=your unique public ip address`
+> `masternodeprivkey=Result of Step 1`
+
 Make sure to replace rpcuser and rpcpassword with your own.
 
 10) to exit the editor press 
-esc
- then 
-:wq!
- then press enter
+`esc`
+then 
+`:wq!`
+then press enter
 
-Start your masternode
-11)Finally, you need to start the following in this order:
+### Start your masternode
+11. Finally, you need to start the following in this order:
 – Start the daemon client in the VPS. First go back to your installed wallet directory, 
-cd ~/ODIN-3.1.0/bin
+
+`cd ~/ODIN-3.1.0/bin`
+
 and then start the wallet using 
-./ODINd
+
+`./ODINd`
 
 – From the Control wallet debug console
-startmasternode alias false <mymnalias>
+
+`startmasternode alias false <mymnalias>`
 
 where <mymnalias> is the name of your masternode alias (without brackets)
 
 The following should appear:
-“overall” : “Successfully started 1 masternodes, failed to start 0, total 1”,
-“detail” : [
-{
-“alias” : “<mymnalias>”,
-“result” : “successful”,
-“error” : “”
-}
+> “overall” : “Successfully started 1 masternodes, failed to start 0, total 1”,
+> “detail” : [
+> {
+> “alias” : “<mymnalias>”,
+> “result” : “successful”,
+> “error” : “”
+> }
 
 – Back in the VPS (remote wallet), start the masternode
-./ODIN-cli startmasternode local false
 
-– A message “masternode successfully started” should appear
+`./ODIN-cli startmasternode local false`
 
-12)Use the following command to check status:
+– The following message should appear:
+> “masternode successfully started”
 
-./ODIN-cli masternode status
+12. Use the following command to check status:
+
+`./ODIN-cli masternode status`
 
 You should see something like:
 
-{
-“txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
-“outputidx” : 0,
-“netaddr” : “45.11.111.111:51472”,
-“addr” : “o6fujc45645645445645R7TiCwexx1LA1”,
-“status” : 4,
-“message” : “Masternode successfully started”
-}
+> {
+> “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
+> “outputidx” : 0,
+> “netaddr” : “45.11.111.111:51472”,
+> “addr” : “o6fujc45645645445645R7TiCwexx1LA1”,
+> “status” : 4,
+> “message” : “Masternode successfully started”
+> }
 
 Congratulations! You have successfully created your masternode!
 
