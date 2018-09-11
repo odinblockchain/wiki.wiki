@@ -7,6 +7,14 @@ Provision an instance, we recommend Ubuntu 16.04 LTS (Sept 2018)
 * Select region and ensure an SSH key is added to the created instance.
 
 SSH to root@your.droplet.ip and run the following on the command line
+(If using the smallest DigitalOcean 1G Droplet use the following first:
+```
+sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
+sudo mkswap /var/swap.img
+sudo chmod 600 /var/swap.img
+sudo swapon /var/swap.img
+```
+
 ```
 apt-get update
 apt-get dist-upgrade -y
