@@ -3,4 +3,4 @@
 * Stub! What is the purpose of Masternodes?
 * Stub! Brief summary of the different Masternode tiers, what role each might play, how one can be eligible for each tier
 
-#### [› Installation](/odinblockchain/wiki/wiki/Masternode-Installation)
+#### [› Masternode Installation](/odinblockchain/wiki/wiki/Masternode-Installation)
