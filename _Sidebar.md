@@ -1,6 +1,6 @@
 ## Basics
 - [Home](/odinblockchain/wiki/wiki/)
-- [Getting ODN](/odinblockchain/wiki/wiki/Getting-ODIN)
+- [Getting ODIN](/odinblockchain/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
@@ -25,21 +25,21 @@
 - ~~Contributing~~ Stub
 - ~~Ongoing Projects~~ Stub
 
-## [ΩDIN Ecosystem (ΩE)](/odinblockchain/wiki/wiki/OE-ODIN-Ecosystem)
-- [ODIN Decentralised Platform (ΩDP)](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
-- [ODIN Decentralised Applications (ΩDA)](/odinblockchain/wiki/wiki/ODA-ODIN-Decentralised-Applications)
-- [ODIN Decentralised Extensions (ΩDE)](/odinblockchain/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
-- [ODIN Decentralised Repository (ΩDR)](/odinblockchain/wiki/wiki/ODR-ODIN-Decentralised-Repository)
+## [ODIN Ecosystem (ØE)](/odinblockchain/wiki/wiki/OE-ODIN-Ecosystem)
+- [ODIN Decentralised Platform (ØDP)](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
+- [ODIN Decentralised Applications (ØDA)](/odinblockchain/wiki/wiki/ODA-ODIN-Decentralised-Applications)
+- [ODIN Decentralised Extensions (ØDE)](/odinblockchain/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
+- [ODIN Decentralised Repository (ØDR)](/odinblockchain/wiki/wiki/ODR-ODIN-Decentralised-Repository)
 
-## [ΩDIN Platform (ΩDP)](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
-- ~~[ODIN Identity (ΩID)](/odinblockchain/wiki/wiki/OID-ODIN-Identity)~~ Stub
-- ~~[ODIN Smart Contracts (ΩSC)](/odinblockchain/wiki/wiki/OSC-ODIN-Smart-Contract)~~ Stub
-- ~~[ODIN Token Platform (ΩTP)](/odinblockchain/wiki/wiki/OTP-ODIN-Tokenization-Platform)~~ Stub
-- ~~[ODIN Decentralised Exchange (ΩDEX)](/odinblockchain/wiki/wiki/ODEX-ODIN-Decentralised-EXchange)~~ Stub
-- ~~[ODIN Payment Solution (ΩPS)](/odinblockchain/wiki/wiki/OPS-ODIN-Payment-Solution)~~ Stub
+## [ODIN Platform (ØDP)](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
+- ~~[ODIN Identity (ØID)](/odinblockchain/wiki/wiki/OID-ODIN-Identity)~~ Stub
+- ~~[ODIN Smart Contracts (ØSC)](/odinblockchain/wiki/wiki/OSC-ODIN-Smart-Contract)~~ Stub
+- ~~[ODIN Token Platform (ØTP)](/odinblockchain/wiki/wiki/OTP-ODIN-Tokenization-Platform)~~ Stub
+- ~~[ODIN Decentralised Exchange (ØDEX)](/odinblockchain/wiki/wiki/ODEX-ODIN-Decentralised-EXchange)~~ Stub
+- ~~[ODIN Payment Solution (ØPS)](/odinblockchain/wiki/wiki/OPS-ODIN-Payment-Solution)~~ Stub
 
-## [ΩDIN Applications (ΩDA)](/odinblockchain/wiki/wiki/ODA-ODIN-Decentralised-Applications)
-- [ODIN Secure Messenger (ΩSM)](/odinblockchain/wiki/wiki/OSM-ODIN-Secure-Messenger)
+## [ODIN Applications (ØDA)](/odinblockchain/wiki/wiki/ODA-ODIN-Decentralised-Applications)
+- [ODIN Messenger (ØM)](/odinblockchain/wiki/wiki/OSM-ODIN-Secure-Messenger)
 - [Messenger Prototype Webapp](/odinblockchain/wiki/wiki/Messenger-Prototype-Webapp)
 
-## [ΩDIN Extensions (ΩDE)](/odinblockchain/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
+## [ODIN Extensions (ØDE)](/odinblockchain/wiki/wiki/ODE-ODIN-Decentralised-Extensions)
