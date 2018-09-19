@@ -3,23 +3,27 @@
 | Spec                    | Details                |
 | ----------------------- | ---------------------- |
 | Trading Symbol          | ODIN                   |
-| Initial Supply          | xx,xxx,xxx             |
-| Current Supply          | xx,xxx,xxx             |
-| Circulating Supply      | xx,xxx,xxx             |
-| Block Reward            | xx                     |
-| Min Tx Fee              | xx.xx                  |
+| Initial Supply          | 99,000,000             |
+| Current Supply          | 99,000,000             |
+| Circulating Supply      | 99,000,000             |
+| Block Reward            | 355                    |
+| Min Tx Fee              | 0.0001                 |
 | Algorithm               | NIST5                  |
 | PoW Difficulty Algorithm| Dark Gravity Wave v3.0 |
 | PoS Difficulty Algorithm| Blackcoin PoS v3.0     |
-| Consensus Model         | PoS (after block 7500) |
-| Staking Return          | XX%                    |
-| Block Time              | 90 Seconds             |
-| Confirmation            | 6 Blocks (~9 Minutes)  |
-| Block Size              | 1 MB                   |
-| PubKey Addr             | 75                     |
-| Script Addr             | 125                    |
-| RPC Port                | 52541                  |
-| P2P Port                | 52543                  |
+| Consensus Model         | PoS (after block 3600) |
+| Masternode Staking      | 60%                    |
+| Regular Wallet Staking  | 40%                    |
+| Target Block Time       | 120 Seconds            |
+| Confirmation            | 5 Blocks (~10 Minutes) |
+| Minimum Staking Age     | 720 Blocks (~24 Hours) |
+| Max Block Size          | 2 MB                   |
+| PubKey Addr             | 115                    |
+| Script Addr             | 57                     |
+| P2P Port                | 22100                  |
+| RPC Port                | 22101                  |
+| Testnet P2P Port        | 12100                  |
+| Testnet RPC Port        | 12101                  |
 | Protocol Support        | IPV4, IPV6, TOR        |
 
 #### Blackcoin Proof of Stake (*"PoSv3"*) v3.0
