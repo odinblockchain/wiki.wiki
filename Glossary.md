@@ -1,4 +1,8 @@
 ### ODIN
+* **Ø**: The currency symbol used for ODIN; equals `1.0` ODIN
+
+* **ø**: The currency symbol used for fractions of ODIN; equals `0.00000001` ODIN
+
 * **OE**: ODIN Ecosystem.
 
 * **ODP**: ODIN Decentralised Platform.
@@ -7,7 +11,7 @@
 
 * **ODE**: ODIN Decentralised Extension.
 
-* **OSM**: ODIN Secure Messager.
+* **OM**: ODIN Messager.
 
 
 ### Cryptography
