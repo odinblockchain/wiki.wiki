@@ -21,19 +21,17 @@ Users signed in with GitHub can edit and add pages through this Technical Wiki u
 
 ## ODIN Communities
 
-#### [🐦 Official ODIN Twitter](/odinblockchain/wiki/wiki/)
-Blurb
+#### [🐦 Official ODIN Twitter](https://twitter.com/odinblockchain)
+Follow us on Twitter to be notified of important announcements, blockchain updates, articles, and more!
 
-#### [🤖 Official ODIN Reddit](/odinblockchain/wiki/wiki/)
-Blurb
+#### [🤖 Official ODIN Reddit](https://www.reddit.com/r/OdinBlockchain/)
+Start a discussion with other ODIN community members or propose budget ideas when the ODIN community budget system activates.
 
-#### [👾 Official ODIN Discord](/odinblockchain/wiki/wiki/)
-Blurb
+#### [👾 Official ODIN Discord](https://discord.me/odinblockchain)
+We have a growing community on Discord with various topic channels as well as a Tipping system to spread ODIN around.
 
-#### [📫 Official ODIN Telegram](/odinblockchain/wiki/wiki/)
-Blurb
-
-#### [📫 Official ODIN Slack](/odinblockchain/wiki/wiki/)
-Blurb
+#### [📫 Official ODIN Telegram](https://t.me/ODINchain)
+Along with Discord, our Telegram server is another growing community of ODIN settlers.
 
 ## Support
+Send an email to support@obsidianplatform.com if you have any questions or would like to get in touch with us directly!
