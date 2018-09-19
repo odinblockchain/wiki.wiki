@@ -3,6 +3,7 @@
 | Spec                    | Details                |
 | ----------------------- | ---------------------- |
 | Trading Symbol          | ODIN                   |
+| Currency Symbol         | Ø                      |
 | Initial Supply          | 99,000,000             |
 | Current Supply          | 99,000,000             |
 | Circulating Supply      | 99,000,000             |
