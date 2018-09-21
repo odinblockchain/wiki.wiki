@@ -4,6 +4,6 @@ ODEs are apps that serve to function within the context of a standalone DApp (OD
 
 This functionality will help reinforce sub-communities, mostly developer and fan communities that have to deal with specific ODAs. This could be useful for testing features prior to integrating them into a new ODA version, for customising ODAs for specific operations or just for means of personal expression. Furthermore, being that ODEs would be more common with popular ODAs, the extension format would provide the developers exposure to large volume of relevant users.
 
-Potential ODE examples, within the context of the OSM app could be emoji sets, custom skins, chat machine translation, etc.
+Potential ODE examples, within the context of a Messenger app could be emoji sets, custom skins, chat machine translation, etc.
 
-#### [› Read more about the OSM](/odinblockchain/wiki/wiki/OSM-ODIN-Secure-Messenger)
+#### [› Read more about the Messenger](/odinblockchain/wiki/wiki/OSM-ODIN-Secure-Messenger)
