@@ -19,4 +19,4 @@ ODIN is currently available on the following exchanges and is traded with the OD
 
 ## Trading and price analytics
 
-#### [› Soon](https://coinmarketcap.com/)\
+#### [› Soon™](https://coinmarketcap.com/)\
