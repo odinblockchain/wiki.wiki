@@ -16,12 +16,7 @@ ODIN is currently available on the following exchanges and is traded with the OD
 
 | Exchange  | Traded Pair |
 | --------- |:-----------:|
-| Cryptopia | BTC         |
-| HitBTC    | BTC         |
-| C-CEX     | BTC, USDT   |
 
 ## Trading and price analytics
 
-#### [› CoinMarketCap](https://coinmarketcap.com/currencies/obsidian/)
-#### [› CryptoCompare](https://www.cryptocompare.com/coins/odn/overview/)
-#### [› Coingy](https://www.coinigy.com/)
+#### [› Soon](https://coinmarketcap.com/)\
