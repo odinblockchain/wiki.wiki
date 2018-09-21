@@ -1,4 +1,4 @@
-# ΩDᏆN
+# ØDIN
 
 ## Welcome to the ODIN Technical Wiki
 This is a community maintained wiki covering technical aspects, topics, and technologies associated to the ODIN Ecosystem. This wiki will aim to service interested developers, onlookers, or general blockchain enthusiasts whom may be able to solve a problem through a protocol/service available within the ODIN Decentralised Platform. All information provided and contributed are licensed through CC0 which aligns with the philosophy of an open and collaborative space ODIN intends to be.
