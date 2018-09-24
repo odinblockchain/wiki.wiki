@@ -14,6 +14,7 @@
 ## Infrastructure
 - ~~[Mining ODIN](/odinblockchain/wiki/wiki/Mining-ODIN)~~ WIP
 - ~~[Masternodes](/odinblockchain/wiki/wiki/ODIN-Masternodes)~~ WIP
+  - ~~[Setup](/odinblockchain/wiki/wiki/Masternode-Installation) ~~ WIP
 - ~~[Clients](/odinblockchain/wiki/wiki/ODIN-Clients)~~ WIP
 
 ## Blockchain
