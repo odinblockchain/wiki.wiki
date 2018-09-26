@@ -9,7 +9,7 @@ There are 3 ways to install odind:
 After installation regardless of platform perform the following steps:
 
 ### Local Wallet Setup (Cold Wallet)
-*Note:* All generated details about your new masternode stup should be stored on a notepad or somewhere safe and accessible to you for proper setup.
+*Note:* All generated details about your new masternode setup should be stored on a notepad or somewhere safe and accessible to you for proper setup.
 
 1. Open debug console (*Tools -> Debug console*)
 2. Generate a new private key for your masternode:
