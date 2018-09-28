@@ -4,6 +4,10 @@ STUB
 <tr><td><= xxx,600</td><td>x ODIN</td><td>x ODIN</td><td>x ODIN</td></tr>
 </table>
 
+| Reward Phase  | Start Block   | End Block | Block Reward | Community % | Masternode % | Staking % |
+| ------------- |:-------------:|:---------:|-------------:|:-----------:|:------------:|:---------:|
+| PoW Premine   | 0             | 200       | 495,000 Ø    | 0 %         | 60 %         | 40 %      |
+
 ```cpp
 /**
  * ODIN Block Reward Structure:
