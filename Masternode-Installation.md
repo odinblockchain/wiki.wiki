@@ -1,5 +1,10 @@
 ## Installation
-There are 3 ways to install odind:
+
+### Qt GUI Wallet
+1. #### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
+
+### Headless (non-GUI)
+There are 3 ways to install `odind`:
 
 1. #### [› From pre-compiled binaries](/odinblockchain/wiki/wiki/odin-client--binaries)
 2. #### [› Compiling from source](/odinblockchain/wiki/wiki/odin-client--source)
