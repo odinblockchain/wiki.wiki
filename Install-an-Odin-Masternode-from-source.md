@@ -26,7 +26,7 @@ add-apt-repository -y ppa:bitcoin/bitcoin \
 && apt-get update \
 && apt-get install -y libdb4.8-dev libdb4.8++-dev
 
-git clone https://github.com/Manbearpixel/Odin.git \
+git clone https://github.com/odinblockchain/Odin.git \
 && cd Odin \
 && git checkout odin-fork \
 && ./autogen.sh \
