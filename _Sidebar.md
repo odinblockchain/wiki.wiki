@@ -21,7 +21,7 @@
 - [About ODIN](/odinblockchain/wiki/wiki/Blockchain-Summary)
 - ~~[Consensus Details](/odinblockchain/wiki/wiki/Blockchain-Consensus)~~ WIP
 - ~~[Blockchain Specs](/odinblockchain/wiki/wiki/Blockchain-Spec)~~ WIP
-
+- ~~[Blockchain Reward Spec](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)~~ WIP
 ## Development
 - ~~Contributing~~ Stub
 - ~~Ongoing Projects~~ Stub
