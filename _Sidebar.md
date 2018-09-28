@@ -1,6 +1,6 @@
 ## Basics
 - [Home](/odinblockchain/wiki/wiki/)
-- [Getting ODIN](/odinblockchain/wiki/wiki/Getting-ODIN)
+- [Getting ØDIN](/odinblockchain/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
