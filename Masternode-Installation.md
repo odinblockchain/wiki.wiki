@@ -13,7 +13,7 @@ After installation regardless of platform perform the following steps:
 
 1. Open debug console (*Tools -> Debug console*)
 2. Generate a new private key for your masternode:
-  - `masternode keygen`
+  - `masternode genkey`
 3. Generate a local address for your masternode:
   - `getaccountaddress mn01`
 4. Send a transaction with **exactly 25,000** ODIN to the address generated
