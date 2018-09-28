@@ -1,23 +1,22 @@
 ## Blockchain Technical Details
 
 | Spec                    | Details                |
-| ----------------------- | ---------------------- |
+| ----------------------- | ---------------------: |
 | Trading Symbol          | ODIN                   |
 | Currency Symbol         | Ø                      |
-| Initial Supply          | 99,000,000             |
-| Current Supply          | 99,000,000             |
-| Circulating Supply      | 99,000,000             |
-| Block Reward            | 355*                   |
-| Min Tx Fee              | 0.0001                 |
+| Premine                 | 99,000,000             |
+| Current Supply          | 99,495,684             |
+| Circulating Supply      | 99,495,684             |
+| Block Reward            | Variable*              |
+| Min Tx Fee              | 0.0001 Ø               |
 | Algorithm               | NIST5                  |
 | PoW Difficulty Algorithm| Dark Gravity Wave v3.0 |
 | PoS Difficulty Algorithm| Blackcoin PoS v3.0     |
-| Consensus Model         | PoS (after block 3600) |
-| Masternode Staking      | 60%                    |
-| Regular Wallet Staking  | 40%                    |
-| Target Block Time       | 120 Seconds            |
-| Confirmation            | 5 Blocks (~10 Minutes) |
-| Minimum Staking Age     | 720 Blocks (~24 Hours) |
+| Consensus Model         | PoS (after block 200)  |
+| Staking                 | 40% Variable**         |
+| Target Block Time       | 60 Seconds             |
+| Confirmation            | 10 Blocks (~10 min)    |
+| Minimum Staking Age     | 21,600 Blocks (~6 hrs) |
 | Max Block Size          | 2 MB                   |
 | PubKey Addr             | 115                    |
 | Script Addr             | 57                     |
@@ -27,10 +26,30 @@
 | Testnet RPC Port        | 12101                  |
 | Protocol Support        | IPV4, IPV6, TOR        |
 
-#### *ODIN Block Reward
-The Block Reward scheme for the ODIN Blockchain decreases overtime after reaching certain pre-determined milestones. These milestones are estimated time periods and correlate to what the current block height is for ODIN. Additionally, the rewards are divided up between Masternode Staking, Wallet Staking, and Community Budgets.
+## Masternode Technical Details
+
+| Spec                    | Details                |
+| ----------------------- | ---------------------: |
+| Masternode Staking      | 60% Variable**         |
+| Collateral              | 25,000 Ø               |
+
+## Community Budget Technical Details
+
+| Spec                          | Details          |
+| ----------------------------- | ----------------:|
+| Monthly Allowance             | 10% Variable**   |
+| Proposal Fee (non-refundable) | 50 Ø             |
+| Budget Cycle (blocks)         | 43,200 (~1 month |
+
+> ##### *ODIN Block Reward
+> The Block Reward scheme for the ODIN Blockchain decreases overtime after reaching certain block heights defined in the blockchain code. These milestone block heights are estimated time periods and are by no means entirely accurate.
+
+> ##### **ODIN Reward Variable
+> ODIN Blockchain rewards are divided up between Community Budgets, Masternode Staking, and Regular Wallet Staking. We plan to implement a "See-saw" reward structure by Year One that begins to allocate more returns to the Community budget and Masternode holders.
 
 #### [› Learn more about rewards](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)
+
+## Acknowledgements
 
 #### Blackcoin Proof of Stake (*"PoSv3"*) v3.0
 PoSv3 was developed by Pavel Vasin and implemented in the Blackcoin project. It is an updated version of the original "PoSv1" developed and implemented by Peercoin, and improves upon PoSv2. PoSv3 prevents what is referred to as a "short-range" attack where it was possible to iteratively mine an alternative blockchain by iterating through previous block times.
