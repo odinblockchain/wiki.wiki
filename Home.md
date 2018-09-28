@@ -1,7 +1,7 @@
 # ØDIN
 
 ## Welcome to the ODIN Technical Wiki
-This is a community maintained wiki covering technical aspects, topics, and technologies associated to the ODIN Ecosystem. This wiki will aim to service interested developers, onlookers, or general blockchain enthusiasts whom may be able to solve a problem through a protocol/service available within the ODIN Decentralised Platform. All information provided and contributed are licensed through CC0 which aligns with the philosophy of an open and collaborative space ODIN intends to be.
+This is the official ODIN wiki, covering technical information, topics, and technologies associated with the ODIN ecosystem, with contributions from the ODIN community. The aim of the wiki is to service interested developers, designers, entrepreneurs, general blockchain enthusiasts, and all sorts of other users whom would like to solve problems through a protocol/service available within the decentralized ODIN blockchain platform. All information provided and contributed here is intended to be licensed through Creative Commons (CC0) or MIT Open source license where relevant and appropriate. This helps us all to aligns with the initial vision and philosophy which the ODIN Blockchain founders intended on inception.
 
 #### 📣 ANN: Stubs ~~
 There are currently numerous pages that have not been completed yet. We are working to provide more content and information within this wiki!
