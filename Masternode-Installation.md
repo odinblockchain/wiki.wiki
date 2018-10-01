@@ -6,7 +6,7 @@
 ### Headless (non-GUI)
 There are 3 ways to install `odind`:
 
-1. #### [› From pre-compiled binaries](/odinblockchain/wiki/wiki/odin-client--binaries)
+1. #### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
 2. #### [› Compiling from source](/odinblockchain/wiki/wiki/Install-an-Odin-Masternode-from-source)
 3. #### [› Using docker](/odinblockchain/wiki/wiki/odin-client--docker) 
 
