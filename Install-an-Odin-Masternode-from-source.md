@@ -28,7 +28,6 @@ add-apt-repository -y ppa:bitcoin/bitcoin \
 
 git clone https://github.com/odinblockchain/Odin.git \
 && cd Odin \
-&& git checkout odin-fork \
 && ./autogen.sh \
 && ./configure \
 && make \
