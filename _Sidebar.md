@@ -3,6 +3,7 @@
 - [Getting ØDIN](/odinblockchain/wiki/wiki/Getting-ODIN)
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
+- [Guides](/odinblockchain/wiki/wiki/ODIN-Guides)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
 - [CC0 License](/odinblockchain/wiki/wiki/CC0-License)
 
