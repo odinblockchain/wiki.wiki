@@ -1,4 +1,4 @@
-Install [Docker](https://www.docker.com/) and odind following the README at the [odind-docker](https://github.com/odinblockchain/odind-docker) repo
+Install [Docker](https://www.docker.com/) and **odind** following the install steps at the [odind-docker](https://github.com/odinblockchain/odind-docker) repo
 
 ### Local Wallet Setup (Cold Wallet)
 
