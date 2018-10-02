@@ -31,8 +31,8 @@ mn01 142.93.34.19:22100 5ekM49P26ujZCfPRRYq2uyBWCaRutyp4bhdi1LpWSW3eAprxLMG fdcc
 
 1. Edit `~/odin-wallet/odin.conf` and enter the following information:
 ```
-rpcuser=**<someuser>**
-rpcpassword=**<somepassword>**
+rpcuser=<someuser>
+rpcpassword=<somepassword>
 rpcallowip=127.0.0.1
 staking=1
 server=1
@@ -40,10 +40,10 @@ listen=1
 daemon=1
 logtimestamps=1
 maxconnections=256
-externalip=**<your_masternode_ip>**
-masternodeaddr=**<your_masternode_ip>**
+externalip=<your_masternode_ip>
+masternodeaddr=<your_masternode_ip>
 masternode=1
-masternodeprivkey=**<masternode_private_key>**
+masternodeprivkey=<masternode_private_key>
 
 ```
 
