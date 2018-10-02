@@ -20,6 +20,12 @@ Install [Docker](https://www.docker.com/) and **odind** following the install st
 mn01 127.0.0.1:22100 5xxx... 2xxx... 0
 ```
 
+(_For example_)
+```
+# alias your.vps.public.ip:22100 privkey-generated-in-step-2-above transaction-id-in-step6-above 0
+mn01 142.93.34.19:22100 5ekM49P26ujZCfPRRYq2uyBWCaRutyp4bhdi1LpWSW3eAprxLMG fdcc165660fe4ea7f56e2320aa28c65b9d51168ce047d41c50df38e74f136088 0
+```
+
 ### Masternode Wallet (Hot Wallet)
 *Note:* After installing ODIN on your Masternode, let it run once to setup the proper directory structure and then stop the ODIN process and continue ahead. Information surrounded by `<` and `>` should be replaced with **your own information**.
 
