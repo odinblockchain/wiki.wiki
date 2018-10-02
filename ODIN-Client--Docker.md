@@ -48,5 +48,5 @@ Restart your local wallet so the masternode config file is read and accepted. Go
 
 On your Masternode you can confirm it is setup properly by entering:
 
-`docker exec odind-docker odin-cli getmasternodestatus`.
+`docker exec odind-docker odin-cli getmasternodestatus`
 
