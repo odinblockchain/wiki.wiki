@@ -1,13 +1,6 @@
-Provision an instance, we recommend Ubuntu 16.04 LTS (Sept 2018)
+The following install steps have been tested with Ubuntu 16.04 LTS (Sept 2018)
 
-### DigitalOcean
-* Setup an SSH key with DigitalOcean [docs](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
-* [Create](https://cloud.digitalocean.com/droplets/new) -> Droplets
-* Distributions, Select Ubuntu 16.04 x64
-* Select region and ensure an SSH key is added to the created instance.
-
-SSH to root@your.droplet.ip and run the following on the command line
-(_if using the smallest DigitalOcean 1G Droplet use the following first:_)
+_If using a VM/VPS with < 1gig of memory please enter the following first:_
 ```
 sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
 sudo mkswap /var/swap.img
