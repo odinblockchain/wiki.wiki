@@ -1,6 +1,6 @@
 The following install steps have been tested with Ubuntu 16.04 LTS (Sept 2018)
 
-_If using a VM/VPS with < 1gig of memory please enter the following first:_
+_If using a VM/VPS with **< 1gig** of memory please enter the following first:_
 ```
 sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
 sudo mkswap /var/swap.img
