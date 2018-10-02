@@ -3,4 +3,4 @@ Below you will find a list of user contributed or official guides related to the
 
 ## Staking
 
-#### [> Staking ODIN on a VPS](https://github.com/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+#### [› Staking ODIN on a VPS](https://github.com/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
