@@ -23,7 +23,7 @@ mn01 127.0.0.1:22100 5xxx... 2xxx... 0
 ### Masternode Wallet (Hot Wallet)
 *Note:* After installing ODIN on your Masternode, let it run once to setup the proper directory structure and then stop the ODIN process and continue ahead. Information surrounded by `<` and `>` should be replaced with **your own information**.
 
-1. Edit the `odin.conf` file and enter the following information:
+1. Edit `~/odin-wallet/odin.conf` and enter the following information:
 ```
 rpcuser=<someuser>
 rpcpassword=<somepassword>
@@ -47,5 +47,6 @@ masternodeprivkey=<masternode_private_key>
 Restart your local wallet so the masternode config file is read and accepted. Go to the Masternode page (or Debug Console). If on the Masternode page, click the Masternode you wish to start and click "Start alias". If on the debug console, enter `startmasternode alias false <alias_name>`.
 
 On your Masternode you can confirm it is setup properly by entering:
+
 `docker exec odind-docker odin-cli getmasternodestatus`.
 
