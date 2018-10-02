@@ -1,6 +1,6 @@
 This is a modified version of the original *"Pixxl's Guide to the Headless Obsidian Node Galaxy"* [source](https://github.com/obsidianproject/Obsidian-Qt/wiki/Setting-up-a-VPS-to-stake-your-Obsidian!-~@Pixxl)
 
-# Pixxl's Guide to the Headless Obsidian Node Galaxy
+# Pixxl's Guide to the Headless ODIN Node Galaxy
 ###### v1.0.0 (Updated 10/02/2018)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
@@ -9,15 +9,16 @@ So you've decided to stake your ODIN on a machine other than your sweet gaming r
 I will be referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to DO are a referral link which will give you $10 of free Credit for your DO account. The lowest tier VPS is $5 a month, which is what I used to create this guide. I have no affiliation with [DigitalOcean]. Making an account on DO through my referral link gives me server credit if you continue their service which help support my projects :). Donations and Tips are welcomed if you find me on the [ODIN Slack](https://discord.me/odinblockchain) (@Pixxl) or by sending Ø to my address at the bottom of this guide.
 
 #### Key Terminology
-- **Ø** - A representation of ODIN as a digital currency, 1 Ø = 1 ODIN
-- **VPS** - Virtual Private Server
-- **GUI** - Graphical User Interface
-- **SSH** - Secure SHell
-- **VPS** - Virtual Private Server; A virtual machine running somewhere else remotely
-- **headless** - A non-GUI application
-- **cli** - Command Line Interface
-- **odind** - The headless ODIN Blockchain wallet
-- **odin-cli** - The way you can talk to the running ODIN Blockchain process
+- **Ø** - A representation of ODIN as a digital currency, 1 Ø = 1 ODIN;
+- **VPS** - Virtual Private Server;
+- **GUI** - Graphical User Interface;
+- **SSH** - Secure SHell;
+- **VPS** - Virtual Private Server; A virtual machine running somewhere else remotely;
+- **headless** - A non-GUI application;
+- **cli** - Command Line Interface;
+- **PoS** - Proof of Stake; A blockchain consensus protocol;
+- **odind** - The headless ODIN Blockchain wallet;
+- **odin-cli** - The way you can talk to the running ODIN Blockchain process;
 
 #### Estimated Time
 TBD
@@ -104,7 +105,7 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev -y
 #### Create a system SWAP file to handle large processing
 ```
 # Setup the system SWAP memory usage to make sure we have enough memory
-# to get through obsidiand creation later on and libsodium installation.
+# to get through odind creation later on.
 # More info: https://support.rackspace.com/how-to/create-a-linux-swap-file/
 sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
 sudo mkswap /var/swap.img
@@ -147,99 +148,104 @@ cd odin/src
 NPROC=$(nproc)
 make -j$NPROC
 
-# Install odind and related binary files to your machine
+# Install odind and related binary files to your machine (/usr/bin/)
 make install
 
+# Alternatively you can create "symlinks" to your local github repo
+ln -s ~/github/odin/src/odind /usr/bin/odind
+ln -s ~/github/odin/src/odin-cli /usr/bin/odin-cli
+ln -s ~/github/odin/src/odin-tx /usr/bin/odin-tx
 ```
 
 
 
 ## Post Setup
-Hey you've made it this far! If everything was successful you can now run `obsidiand` on your VPS to begin running the Obsidian-QT wallet headless! But before you do that, and begin staking there are some commands you should run first, and I should also explain how to run your Obsidian-QT wallet in the background (_a background process_). Please be aware that it may take some time depending on your connection and how big the blockchain is for you to catch up and download everything.
+Hey you've made it this far! If everything was successful you can now run `odind` on your VPS to begin running the ODIN-Qt wallet headlessly! But before you do that, and begin staking there are some commands you should know and run first. Please be aware that it may take some time depending on your connection and how big the blockchain is for you to catch up and download everything.
 
 #### Wallet Setup
-After you run `obsidiand` or `obsidiand -daemon` for the first time you **need** to encrypt your wallet for proper wallet/staking setup. The command to setup is `obsidiand encryptwallet <PASSWORD>` where the password can be anything you'll remember as you'll need this to unlock your wallet for staking or exporting private keys. After you run that command you are told that the server is stopping, your wallet has been setup properly, and you can continue using obsidiand.
+After you run `odind` or `odind -daemon` for the first time you **need** to encrypt your wallet for proper wallet/staking setup. The command to encrypt your wallet is `odin-cli encryptwallet somesecurepassword123` where the password can be anything you'll remember as you'll need this to unlock your wallet for staking or exporting private keys. After you run that command you are told that the server is stopping, your wallet has been setup properly, and you can continue using `odind`.
 
 ```
-user@SERVER:~# obsidiand -daemon
-user@SERVER:~# Obsidian server starting
+user@SERVER:~# odind -daemon
+user@SERVER:~# ODIN server starting
 
-user@SERVER:~# obsidiand encryptwallet SECRET_PASSWORD
-wallet encrypted; Obsidian server stopping, restart to run with encrypted wallet. The keypool has been flushed, you need to make a new backup.
-user@SERVER:~# obsidiand -daemon
+user@SERVER:~# odin-cli encryptwallet SECRET_PASSWORD
+wallet encrypted; ODIN server stopping, restart to run with encrypted wallet. The keypool has been flushed, you need to make a new backup.
+user@SERVER:~# odind -daemon
 ```
 
-#### First ODN Address Setup
-Now that your `obsidiand` process is running and your wallet is setup you can now generate your first ODN address!
-```
-obsidiand getaccountaddress 0
-```
-
-This will output a generated ODN address and assign it to an account ID of 0. The account ID is used for some Obsidiand commands, but otherwise don't worry about it. You can generate multiple addresses and they can all be associated to account ID 0. You can view addresses stored in your wallet with `obsidiand listaddressgroupings` though your generated address may not show up until you've received a transaction. I always recommend sending a test transaction of a couple ODN to any new wallet to confirm everything is working before you send larger amounts.
-
-#### Staking your ODN
-The amount of ODN you have stored in your wallet/address needs to be confirmed **100 times** before that balance can begin contributing to the Proof-of-Stake protocol that Obsidian runs on. You may have noticed that after sending ODN to your wallet and unlocking your wallet for staking that `obsidiand getstakinginfo` may show `false`  next to the `staking` property:
+#### First ODIN Address Setup
+Now that your `odind` process is running and your wallet is setup you can now generate your first ODIN address!
 
 ```
-user@vps:~# obsidiand getstakinginfo
+odin-cli getaccountaddress primary
+```
+
+This will output a generated ODIN address and assign it to an account ID of `primary`. The account ID is used for some `odin-cli` commands, but otherwise don't worry about it. You can view addresses stored in your wallet with `odin-cli listaddressgroupings` though your generated address may not show up until you've received a transaction. I always recommend sending a test transaction of a couple Ø to any new wallet to confirm everything is working before you send larger amounts.
+
+#### Staking your Ø
+The amount of Ø you have stored in your wallet/address needs to be confirmed **100 times** before that balance can begin contributing to the PoS protocol that ODIN runs on. You may have noticed that after sending Ø to your wallet and unlocking your wallet for staking that `odin-cli getstakingstatus` may show `false` next to the `staking` property:
+
+```
+user@vps:~# odin-cli getstakingstatus
 {
-    "enabled" : true,
-    "staking" : false,
-    "errors" : "",
-    ...
+  "validtime": true,
+  "haveconnections": true,
+  "walletunlocked": true,
+  "mintablecoins": true,
+  "enoughcoins": true,
+  "mnsync": true,
+  "staking status": false
 }
 ```
 
-This means that your ODN balance has probably not been confirmed enough times yet on the network. To view how many confirmations your incoming transactions are currently at, you can use `obsidiand listunspent` which will display a list of transactions and metadata about each one, including total confirmations.
+This means that your ODIN balance has probably not been confirmed enough times yet on the network. To view how many confirmations your incoming transactions are currently at, you can use `odin-cli listunspent` which will display a list of transactions and metadata about each one, including total confirmations.
 
 ```
-user@vps:~# obsidiand listunspent
+user@vps:~# odin-cli listunspent
 ...
 [
     {
-        "txid" : "xxx",
-        "vout" : 1,
-        ...
-        "confirmations" : 14,
-        "spendable" : true
-    }
+    "txid": "ff43459eb37e61608f81ac10007cffe318f89b4f6ce0c10f0e9cc3b0b31a23cc",
+    "vout": 3,
+    "address": "ofAb2AdvGKPdDzeqZdncBs7wbjvSZUaNjo",
+    "account": "mn07",
+    "scriptPubKey": "76a914f494835b5a24ef6b16e8de2c82d9abc7ca6155a188ac",
+    "amount": 3.00000000,
+    "confirmations": 1568,
+    "spendable": true
+  }
 ]
 ```
 
 
-## Useful obsidiand commands
-Now that you can use `obsidiand` on your VPS there are numerous commands you can send using that executable while your server is running. For a full list, simply enter `obsidiand help` which will output a list of commands available to you. I'll review a couple important ones.
+## Useful odin-cli commands
+Now that you can use `odin-cli` on your VPS there are numerous commands you can send using that executable while your server is running. For a full list, simply enter `odin-cli help` which will output a list of commands available to you. I'll review a couple important ones.
 
-##### Start Obsidian-QT as a Background Process
-To start Obsidian-QT in the background, just pass the `-daemon` flag when you run `obsidiand` normally.
+##### Start ODIN-Qt as a Background Process
+To start ODIN-Qt in the background, just pass the `-daemon` flag when you run `odind` normally. Also, if you added `daemon=1` to your `odin.conf` file it should start the ODIN Blockchain in the background.
 
 ```
-obsidiand -daemon
+odin-cli -daemon
 ```
 
 ##### Unlock your wallet for Staking
 To unlock your wallet for staking, you will need to run the proper command and pass the correct information. The command below will unlock my wallet for staking for the next 999,999 seconds.
 
 ```
-# obsidiand walletpassphrase WALLET_PASSWORD <TIME_SECONDS> <STAKING=true>
-obsidiand walletpassphrase mrcoolguyjpeg123 999999 true
+# odin-cli walletpassphrase WALLET_PASSWORD <TIME_SECONDS> <STAKING=true>
+odin-cli walletpassphrase mrcoolguyjpeg123 999999 true
 ```
 
 ##### List network information
 ```
-obsidiand getinfo
+odin-cli getinfo
 ```
 
 ##### List staking information
 ```
-obsidiand getstakinginfo
+odin-cli getstakingstatus
 ```
-
-##### List mining information
-```
-obsidiand getmininginfo
-```
-
 
 
 ## Exporting your address/wallet
@@ -248,48 +254,39 @@ So if there comes a time you'd like to export your address and/or wallet you can
 #### Exporting your wallet
 To export your wallet locally on your VPS, all you need to do is run the `cp` command to copy your wallet somewhere else, like your VPS user's desktop:
 ```
-sudo cp ~/.obsidian/wallet.dat ~/wallet.dat
+sudo cp ~/.odin/wallet.dat ~/wallet.dat
 ```
 
 Alternatively, you can use a protocol known as `scp` to copy a file from your remote VPS to your local machine.
 ```
 #scp -i PATH_TO_SSH_KEY USER@VPS_IP:PATH_TO_WALLET.DAT LOCAL_MACHINE_PATH
-scp -i ~/.ssh/id_rsa root@website.com:/odnuser/.obsidian/wallet.dat ~/Desktop/backups
+scp -i ~/.ssh/id_rsa root@website.com:/odnuser/.odin/wallet.dat ~/Desktop/backups/wallet.dat
 ```
 
 #### Exporting your private key
-To export your private key you'll first need to know which addresses you have stored in your wallet which can be done by running `obsidiand listaddressgroupings`.
+To export your private key you'll first need to know which addresses you have stored in your wallet which can be done by running `odin-cli listaddressgroupings`.
 
 Once you have the address you would like to export the private key for figured out, you'll need to unlock your wallet again. You might have already done so for staking, but unlocking your wallet for exporting a private key and for staking are _two different actions_. As such, you will need to **re-enable staking after you finish exporting your private key!**.
 
 ```
 # The below command will unlock your wallet for 600 seconds, not for staking!
-obsidiand walletpassphrase SUPER_SECRET_PASSPHRASE 600
+odin-cli walletpassphrase SUPER_SECRET_PASSPHRASE 600
 ```
 
-Now that the wallet is unlocked, you can run `obsidiand dumpprivkey <ODN Address>` to export the private key for your chosen public key / ODN address. Don't forget to unlock your wallet again for **staking** afterwards!
+Now that the wallet is unlocked, you can run `odin-cli dumpprivkey <ODN Address>` to export the private key for your chosen public key / ODIN address. Don't forget to unlock your wallet again for **staking** afterwards!
 
 ```
-obsidiand walletpassphrase SUPER_SECRET_PASSPHRASE 999999 true
+odin-cli walletpassphrase SUPER_SECRET_PASSPHRASE 999999 true
 ```
-
-
-
-## Done! Now what?
-I'm currently working on some fun projects with the Obsidian Team, as well as a personal RnD project to display information about your node status via a website interface. After some more polishing and fine-tuning, this project should be open sourced and you can set it up yourself! [Have a sneak peak here](https://odn.init.run/).
-
-
 
 ## Support || Questions || Feedback
-Feel free to reach out to the Obsidian Team, or me specifically (@Pixxl) in the Slack for help and questions! Additionally, if you have some feedback or suggestions on how I can improve this guide, please let me know! I am in the process of creating a video which will be added to YouTube sometime soon.
-
-
+Feel free to reach out to the ODIN Team, the ODIN moderators on our Discord or Telegram, or me specifically (@Pixxl) in the Discord for help and questions! Additionally, if you have some feedback or suggestions on how I can improve this guide, please let me know!
 
 ## Donations
 If you are feeling generous I appreciate any tips you send my way! They will help pay for the relentless amount of caffeine I consume, and keep me up coding through the night.
 
-#### Obsidian
-`XKhXakF3mM9cvtWniRQteyAV961WCgBpx3`
+#### ODIN Address
+`oRBmwLiCxvqFGdwzuEEbwFiStuadN8zpXM`
 
 #### Ethereum + other ERC20 tokens
 `0xf4AC2333D03c96Ef0beA27d37ac3c73935590Dd9`
