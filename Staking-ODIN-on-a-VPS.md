@@ -20,6 +20,8 @@ I will be referencing [DigitalOcean] (*"DO"*) throughout this guide. All links t
 - **odind** - The headless ODIN Blockchain wallet;
 - **odin-cli** - The way you can talk to the running ODIN Blockchain process;
 
+#####[> Learn more terminology](/odinblockchain/wiki/wiki/Glossary)
+
 #### Estimated Time
 TBD
 
