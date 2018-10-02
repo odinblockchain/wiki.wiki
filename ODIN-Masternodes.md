@@ -14,7 +14,7 @@ Masternodes on the ODIN network are similar to other cryptocurrencies with Maste
 
 1. Each Masternode requires a collateral of 25,000 Ø;
 2. Each Masternode must be available 24/7 with a limit of 1 hour connection loss;
-3. Each Masternode must meet the minimum of 1 GB RAM, 20 GB Storage, and 1 TB Bandwidth;
+3. Each Masternode must meet the minimum of 1 GB RAM, 20 GB Storage, and handle possibly 1 TB Bandwidth a month;
 
 We recommend setting up a Virtual Private Server (*"VPS"*) to run a Masternode remotely. Some versions of Raspberry Pi may be suitable for running a Masternode but we cannot verify this currently.
 
