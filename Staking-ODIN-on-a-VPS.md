@@ -134,11 +134,11 @@ echo "rpcport=22101" >> $config
 
 #### Download ODIN-Qt and build `odind`
 ```
-# Download ODIN-Qt Git Repo and go to the src/ directory
+# Download ODIN-Qt Git Repo and go to the downloaded folder/directory
 mkdir ~/github
 cd ~/github
 git clone https://github.com/odinblockchain/Odin.git odin
-cd odin/src
+cd odin
 
 # Setup your build environment
 ./autogen.sh
