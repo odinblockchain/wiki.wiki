@@ -15,7 +15,7 @@
 ## Infrastructure
 - ~~[Mining ODIN](/odinblockchain/wiki/wiki/Mining-ODIN)~~ WIP
 - ~~[Masternodes](/odinblockchain/wiki/wiki/ODIN-Masternodes)~~ WIP
-  - ~~[Setup](/odinblockchain/wiki/wiki/Masternode-Installation) ~~ WIP
+  - ~~[Setup](/odinblockchain/wiki/wiki/Masternode-Installation)~~ WIP
 - ~~[Clients](/odinblockchain/wiki/wiki/ODIN-Clients)~~ WIP
 
 ## Blockchain
@@ -23,6 +23,8 @@
 - ~~[Consensus Details](/odinblockchain/wiki/wiki/Blockchain-Consensus)~~ WIP
 - ~~[Blockchain Specs](/odinblockchain/wiki/wiki/Blockchain-Spec)~~ WIP
 - ~~[Blockchain Reward Spec](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)~~ WIP
+- [Blockchain Seeds](/odinblockchain/wiki/wiki/ODIN-Blockchain-Seeds)
+
 ## Development
 - ~~Contributing~~ Stub
 - ~~Ongoing Projects~~ Stub
