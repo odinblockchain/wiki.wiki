@@ -1,7 +1,7 @@
 This is a modified version of the original *"Pixxl's Guide to the Headless Obsidian Node Galaxy"* [source](https://github.com/obsidianproject/Obsidian-Qt/wiki/Setting-up-a-VPS-to-stake-your-Obsidian!-~@Pixxl)
 
 # Pixxl's Guide to the Headless ODIN Node Galaxy
-###### v1.0.0 (Updated 10/02/2018)
+###### v1.0.1 (Updated 10/03/2018)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
@@ -95,13 +95,15 @@ ssh -i ~/.ssh/id_rsa root@123.11.22.123
 sudo apt-get update
 
 # Install dependencies for building headless odind
-# This also adds packages to fix "LibreSSL: This is NOT supported"
-sudo apt-get install -f -y build-essential autoconf automake git g++ libtool make unzip wget qt5-default qt5-qmake qtbase5-dev qtbase5-dev-tools libqt5webkit5 libqt5webkit5-dev libqt5qml5 libqt5quickwidgets5 qml-module-qt-labs-settings qtdeclarative5-dev-tools qttools5-dev-tools libboost-all-dev libssl-dev libdb++-dev libdb5.3++-dev libdb5.3-dev libminiupnpc-dev libqrencode-dev libprotobuf-dev pkg-config libevent-dev libssl1.0-dev
+sudo apt-get install -f -y build-essential autoconf automake git g++ libtool make unzip wget qt5-default qt5-qmake qtbase5-dev qtbase5-dev-tools libqt5webkit5 libqt5webkit5-dev libqt5qml5 libqt5quickwidgets5 qml-module-qt-labs-settings qtdeclarative5-dev-tools qttools5-dev-tools libboost-all-dev libssl-dev libdb++-dev libdb5.3++-dev libdb5.3-dev libminiupnpc-dev libqrencode-dev libprotobuf-dev
 
 # Install Berkley 4.8
 sudo add-apt-repository ppa:bitcoin/bitcoin
 sudo apt-get update
 sudo apt-get install libdb4.8-dev libdb4.8++-dev -y
+
+# Only install the following package IF YOU are using Ubuntu 18.x!
+sudo apt-get install libssl1.0-dev -y
 ```
 
 #### Create a system SWAP file to handle large processing
