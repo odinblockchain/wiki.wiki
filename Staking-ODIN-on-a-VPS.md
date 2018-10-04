@@ -1,7 +1,7 @@
 This is a modified version of the original *"Pixxl's Guide to the Headless Obsidian Node Galaxy"* [source](https://github.com/obsidianproject/Obsidian-Qt/wiki/Setting-up-a-VPS-to-stake-your-Obsidian!-~@Pixxl)
 
 # Pixxl's Guide to the Headless ODIN Node Galaxy
-###### v1.0.1 (Updated 10/03/2018)
+###### v1.0.2 (Updated 10/04/2018)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
@@ -167,7 +167,9 @@ ln -s ~/github/odin/src/odin-tx /usr/bin/odin-tx
 Hey you've made it this far! If everything was successful you can now run `odind` on your VPS to begin running the ODIN-Qt wallet headlessly! But before you do that, and begin staking there are some commands you should know and run first. Please be aware that it may take some time depending on your connection and how big the blockchain is for you to catch up and download everything.
 
 #### Wallet Setup
-After you run `odind` or `odind -daemon` for the first time you **need** to encrypt your wallet for proper wallet/staking setup. The command to encrypt your wallet is `odin-cli encryptwallet somesecurepassword123` where the password can be anything you'll remember as you'll need this to unlock your wallet for staking or exporting private keys. After you run that command you are told that the server is stopping, your wallet has been setup properly, and you can continue using `odind`.
+After you run `odind` or `odind -daemon` for the first time you **need** to encrypt your wallet for proper wallet/staking setup. The command to encrypt your wallet is `odin-cli encryptwallet somesecurepassword123` where the password can be any mix of letters and numbers. You'll need to remember this when you want to unlock your wallet for staking, sending Ø, or for exporting private keys. After you run that command you are told that the server is stopping, your wallet has been setup properly, and you can continue using `odind`.
+
+**Important:** Please do not use special characters when encrypting your wallet. Some users have reported issues, so to stay on the safe side limit yourself to CamelCase and Numb3rs.
 
 ```
 user@SERVER:~# odind -daemon
@@ -230,7 +232,7 @@ Now that you can use `odin-cli` on your VPS there are numerous commands you can 
 To start ODIN-Qt in the background, just pass the `-daemon` flag when you run `odind` normally. Also, if you added `daemon=1` to your `odin.conf` file it should start the ODIN Blockchain in the background.
 
 ```
-odin-cli -daemon
+odind -daemon
 ```
 
 ##### Unlock your wallet for Staking
