@@ -2,7 +2,7 @@ STUB
 
 # ODIN Block Reward Structure:
 
-|     Term names    | Start dates | # Days | Reward per block | Community Development Fund | Masternodes | Masternodes ROI | General Staking | General Staking ROI | Start Block | End Block |
+|     Term names    | Estimated dates | # Days | Reward per block | Community Development Fund | Masternodes | Masternodes ROI | General Staking | General Staking ROI | Start Block | End Block |
 |:-----------------:|:-----------:|:------:|:----------------:|:--------------------------:|:-----------:|:---------------:|:---------------:|:-------------------:|:-----------:|:---------:|
 |   PoW Pre-Launch  |  9/16/2018  |   12   |      495,000     |              -             |      -      |        -        |        -        |          -          |      0      |    200    |
 |     PoS Launch    |  9/28/2018  |    7   |         5        |              -             |      -      |        -        |        -        |          -          |     201     |   14,601  |
