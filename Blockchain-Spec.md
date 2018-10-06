@@ -30,7 +30,7 @@
 
 | Spec                    | Details                |
 | ----------------------- | ---------------------: |
-| Masternode Staking      | 60% Variable**         |
+| Masternode Staking      | 54% Variable**         |
 | Collateral              | 25,000 Ø               |
 
 ## Community Budget Technical Details
