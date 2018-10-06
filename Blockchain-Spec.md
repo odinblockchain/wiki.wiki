@@ -13,7 +13,7 @@
 | PoW Difficulty Algorithm| Dark Gravity Wave v3.0 |
 | PoS Difficulty Algorithm| Blackcoin PoS v3.0     |
 | Consensus Model         | PoS (after block 200)  |
-| Staking                 | 40% Variable**         |
+| Staking                 | 34% Variable**         |
 | Target Block Time       | 60 Seconds             |
 | Confirmation            | 10 Blocks (~10 min)    |
 | Minimum Staking Age     | 60 Blocks (~1 hr)      |
