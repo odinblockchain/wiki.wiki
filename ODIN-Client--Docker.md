@@ -29,7 +29,7 @@ mn01 142.93.34.19:22100 5ekM49P26ujZCfPRRYq2uyBWCaRutyp4bhdi1LpWSW3eAprxLMG fdcc
 ### Masternode Wallet (Hot Wallet)
 *Note:* After installing ODIN on your Masternode, let it run once to setup the proper directory structure and then stop the ODIN process and continue ahead. Information surrounded by `<` and `>` should be replaced with **your own information**.
 
-1. Edit `~/odin-wallet/odin.conf` and enter the following information:
+1. Edit odin.conf `sudo vi ~/odin-wallet/odin.conf` and enter the following information:
 ```
 rpcuser=<someuser>
 rpcpassword=<somepassword>
