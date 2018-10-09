@@ -46,7 +46,7 @@ masternodeprivkey=<masternode_private_key>
 
 ```
 
-2. Start your Masternode wallet again
+2. Restart your masternode with `docker restart odind-docker`
 
 ### Final Steps
 Restart your local wallet so the masternode config file is read and accepted. Go to the Masternode page (or Debug Console). If on the Masternode page, click the Masternode you wish to start and click "Start alias". If on the debug console, enter `startmasternode alias false <alias_name>`.
@@ -54,4 +54,7 @@ Restart your local wallet so the masternode config file is read and accepted. Go
 On your Masternode you can confirm it is setup properly by entering:
 
 `docker exec odind-docker odin-cli getmasternodestatus`
+
+### Troubleshooting
+Tail debug logs `sudo tail -f ~/odin-wallet/debug.log`
 
