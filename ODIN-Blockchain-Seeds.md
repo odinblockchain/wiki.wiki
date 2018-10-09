@@ -2,7 +2,7 @@
 The following list are seeding nodes available and supported by OPL, the creator of ODIN. These nodes are hardcoded into the ODIN-Qt codebase. OPL will be maintaining at max, 25 Masternodes on the ODIN Blockchain to ensure network reliability and stability.
 
 ```
-# San Fransisco
+# San Francisco
 sfo1.odinblockchain.org
 
 # Chicago
