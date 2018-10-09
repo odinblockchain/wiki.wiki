@@ -17,7 +17,7 @@ lon1.odinblockchain.org
 # Amsterdam
 ams1.odinblockchain.org
 
-# Frankfort
+# Frankfurt
 fra1.odinblockchain.org
 
 # Bangalore
