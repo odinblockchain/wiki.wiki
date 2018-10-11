@@ -15,3 +15,13 @@
  * 90% distributed to staking wallets and masternodes.
  * Objective is to encourage increasing community budgets whilst shifting the reward scheme to benefit masternode operators over time.
 ```
+```
+
+## What happens after Nidhogg?
+As it currently stands, the reward scheme set to take place by January 1st, 2021 (height 1,192,527) will continue onwards into the foreseeable future of ODIN. If the community at that time wishes to revise this (such as lowering the reward scheme even more) then we hope to see some community proposals submitted with some good arguments!
+
+We want the future of ODIN to be dictated by the majority. For every Masternode you have running, you get one vote to give towards a monthly community proposal. In the future, there could be proposals for updates done to the codebase such as the reward system. Be part of ODIN and join our various Social Communities and setup a Masternode to have a say in the future of ODIN.
+
+#### [› ODIN Communities](/odinblockchain/wiki/wiki#odin-communities)
+
+#### [› ODIN Masternodes](/odinblockchain/wiki/wiki/ODIN-Masternodes)
