@@ -11,6 +11,7 @@
 - ~~[About](/odinblockchain/wiki/wiki/ODIN-Introduction)~~ Stub
 - ~~[Current Governance](/odinblockchain/wiki/wiki/Current-Governance)~~ WIP
 - ~~[Future Governance](/odinblockchain/wiki/wiki/Future-Governance)~~ WIP
+- [Collaborators](/odinblockchain/wiki/wiki/ODIN-Collaborators)
 
 ## Infrastructure
 - ~~[Mining ODIN](/odinblockchain/wiki/wiki/Mining-ODIN)~~ WIP
