@@ -9,24 +9,40 @@ This idea of collaborators over core team members is still new and will be defin
 
 #### Peter McClory
 > ![Collaborator Pete](https://odin.nyc3.digitaloceanspaces.com/collaborator-pete-small.jpg)
-
+```
 ODIN President
-
 https://www.linkedin.com/in/petermcclory/
+
+Discord: Pete#1037
+```
 ***
 
 #### Vaughn Bullock
 >![Collaborator Vaughn](https://odin.nyc3.digitaloceanspaces.com/collaborator-vaughn-small.jpg)
-
+```
 ODIN Technical Lead
-
 https://www.linkedin.com/in/vaughnbullock/
+
+Discord: Pixxl#8567
+```
 ***
 
 #### Danny Jansen
 >![Collaborator Danny](https://odin.nyc3.digitaloceanspaces.com/collaborator-danny-small.jpg)
-
+```
 ODIN Community Management
-
 https://www.linkedin.com/in/danny-jansen-8400a3b6/
+
+Discord: Pelsjager#7738
+```
+***
+
+#### Chris Haslam
+>![Collaborator Chris](https://placekitten.com/g/150/150)
+```
+ODIN Technical Advisor
+https://www.linkedin.com/in/chrishaslam/
+
+Discord: z3n Ø#2919
+```
 ***
