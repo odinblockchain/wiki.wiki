@@ -11,7 +11,7 @@
 
 * **ODE**: ODIN Decentralised Extension.
 
-* **OM**: ODIN Messager.
+* **OM**: ODIN Messenger.
 
 
 ### Cryptography
