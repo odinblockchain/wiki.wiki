@@ -1,7 +1,7 @@
 ### ODIN
-* **Ø**: The currency symbol used for ODIN; equals `1.0` ODIN
+* **Ø**: The currency symbol used for ODIN; equals `1.0` ODIN.
 
-* **ø**: The currency symbol used for fractions of ODIN; equals `0.00000001` ODIN
+* **ø**: The currency symbol used for fractions of ODIN; equals `0.00000001` ODIN.
 
 * **OE**: ODIN Ecosystem.
 
@@ -26,7 +26,7 @@ See also: http://en.wikipedia.org/wiki/Public-key_cryptography
 
 * **Public key encryption**: a special kind of encryption where there is a process for generating two keys at the same time (typically called a **private key** and a **public key**), such that documents encrypted using one key can be decrypted with the other. Generally, as suggested by the name, individuals publish their public keys and keep their private keys to themselves.
 
-* **Digital signature**: a digital signing algorithm is a process by which a user can produce a short string of data called a "signature" of a document using a private key such that anyone with the corresponding public key, the signature and the document can verify that (1) the document was "signed" by the owner of that particular private key, and (2) the document was not changed after it was signed. Note that this differs from traditional signatures where you can scribble extra text onto a document after you sign it and there's no way to tell the difference; in a digital signature any change to the document will render the signature invalid.
+* **Digital signature**: a digital signing algorithm is a process by which a user can produce a short string of data called a "signature" of a document using a private key such that anyone with the corresponding public key, the signature, and the document can verify that (1) the document was "signed" by the owner of that particular private key, and (2) the document was not changed after it was signed. Note that this differs from traditional signatures where you can scribble extra text onto a document after you sign it and there's no way to tell the difference; in a digital signature any change to the document will render the signature invalid.
 
 
 ### Blockchains
@@ -47,7 +47,7 @@ See also: https://bitcoin.org/en/vocabulary
 
 * **Mining**: mining is the process of repeatedly aggregating transactions, constructing a block and trying different nonces until a nonce is found that satisfies the **Proof-of-Work** condition. If a miner gets lucky and produces a valid block, they are granted a certain number of coins as a reward as well as all of the transaction fees in the block, and all miners start trying to create a new block containing the hash of the newly generated block as their parent.
 
-* **Forging**: similar to mining, forging refers to the work done by **validators** in a **Proof-of-Stake** blockchain consensus model. Forgers process and forge a new generated block onto the blockchain.
+* **Forging**: similar to mining, forging refers to the work done by **validators** in a **Proof-of-Stake** blockchain consensus model. Forgers process and forge a newly generated block onto the blockchain.
 
 * **Stale**: a stale is a block that is created when there is already another block with the same parent out there; stales typically get discarded and are wasted effort.
 
