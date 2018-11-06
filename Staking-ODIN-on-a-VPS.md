@@ -1,12 +1,12 @@
 This is a modified version of the original *"Pixxl's Guide to the Headless Obsidian Node Galaxy"* [source](https://github.com/obsidianproject/Obsidian-Qt/wiki/Setting-up-a-VPS-to-stake-your-Obsidian!-~@Pixxl)
 
 # Pixxl's Guide to the Headless ODIN Node Galaxy
-###### v1.0.2 (Updated 10/04/2018)
+###### v1.1.0 (Updated 11/06/2018)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
-#### Transparency
-I will be referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to DO are a referral link which will give you $10 of free Credit for your DO account. The lowest tier VPS is $5 a month, which is what I used to create this guide. I have no affiliation with [DigitalOcean]. Making an account on DO through my referral link gives me server credit if you continue their service which help support my projects :). Donations and Tips are welcomed if you find me on the [ODIN Slack](https://discord.me/odinblockchain) (@Pixxl) or by sending Ø to my address at the bottom of this guide.
+#### Transparency + Free Credits!
+I will be referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to DO are a referral link which will give you $100 of free Credit for your DO account for 60 days. The lowest tier VPS is $5 a month, which is what I used to create this guide. I have no affiliation with [DigitalOcean]. Making an account on DO through my referral link gives me server credit if you continue their service which help support my projects :). Donations and Tips are welcomed if you find me on the [ODIN Slack](https://discord.me/odinblockchain) (@Pixxl) or by sending Ø to my address at the bottom of this guide.
 
 #### Key Terminology
 - **Ø** - A representation of ODIN as a digital currency, 1 Ø = 1 ODIN;
@@ -95,7 +95,7 @@ ssh -i ~/.ssh/id_rsa root@123.11.22.123
 sudo apt-get update
 
 # Install dependencies for building headless odind
-sudo apt-get install -f -y build-essential autoconf automake git g++ libtool make unzip wget qt5-default qt5-qmake qtbase5-dev qtbase5-dev-tools libqt5webkit5 libqt5webkit5-dev libqt5qml5 libqt5quickwidgets5 qml-module-qt-labs-settings qtdeclarative5-dev-tools qttools5-dev-tools libboost-all-dev libssl-dev libdb++-dev libdb5.3++-dev libdb5.3-dev libminiupnpc-dev libqrencode-dev libprotobuf-dev pkg-config
+sudo apt-get install -f -y build-essential autoconf automake git g++ libtool make unzip wget qt5-default qt5-qmake qtbase5-dev qtbase5-dev-tools libqt5webkit5 libqt5webkit5-dev libqt5qml5 libqt5quickwidgets5 qml-module-qt-labs-settings qtdeclarative5-dev-tools qttools5-dev-tools libboost-all-dev libssl-dev libdb++-dev libdb5.3++-dev libdb5.3-dev libminiupnpc-dev libqrencode-dev libprotobuf-dev pkg-config libevent-dev
 
 # Install Berkley 4.8
 sudo add-apt-repository ppa:bitcoin/bitcoin
@@ -150,7 +150,7 @@ cd odin
 # This will take a *very long time* depending on how many processors
 # (CPU cores) you have available...
 NPROC=$(nproc)
-make -j$NPROC
+make -j $NPROC
 
 # Install odind and related binary files to your machine (/usr/bin/)
 make install
