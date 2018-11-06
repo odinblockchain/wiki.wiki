@@ -152,13 +152,13 @@ cd odin
 NPROC=$(nproc)
 make -j $NPROC
 
-# Install odind and related binary files to your machine (/usr/bin/)
+# Install odind and related binary files to your machine (/usr/local/bin/)
 make install
 
 # Alternatively you can create "symlinks" to your local github repo
-ln -s ~/github/odin/src/odind /usr/bin/odind
-ln -s ~/github/odin/src/odin-cli /usr/bin/odin-cli
-ln -s ~/github/odin/src/odin-tx /usr/bin/odin-tx
+ln -s ~/github/odin/src/odind /usr/local/bin/odind
+ln -s ~/github/odin/src/odin-cli /usr/local/bin/odin-cli
+ln -s ~/github/odin/src/odin-tx /usr/local/bin/odin-tx
 ```
 
 
