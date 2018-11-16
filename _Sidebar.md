@@ -4,6 +4,8 @@
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Guides](/odinblockchain/wiki/wiki/ODIN-Guides)
+  - [› Staking ODIN on a VPS](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+  - [› Write OP_RETURN on ODIN](/odinblockchain/wiki/wiki/OP_RETURN-Transaction-Creation)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
 - [CC0 License](/odinblockchain/wiki/wiki/CC0-License)
 
