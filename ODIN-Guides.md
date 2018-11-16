@@ -5,4 +5,5 @@ Below you will find a list of user contributed or official guides related to the
 #### [› Staking ODIN on a VPS](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
 
 ## Blockchain Related
-#### [› Write OP_RETURN on ODIN](/odinblockchain/wiki/wiki/OP_RETURN-Transaction-Creation)
+#### [› Write OP_RETURN on ODIN](/odinblockchain/wiki/wiki/How-To--OP_RETURN-Transaction-Creation)
+#### [› Submit Masternode Proposal](/odinblockchain/wiki/wiki/How-To--Submit-ODIN-Proposal-Submission)
