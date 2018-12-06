@@ -6,8 +6,9 @@
 | Trading Symbol          | ODIN                   |
 | Currency Symbol         | Ø                      |
 | Premine                 | 99,000,000             |
-| Current Supply          | 99,495,684             |
-| Circulating Supply      | 99,495,684             |
+| Total Supply            | 109,340,185            |
+| Max Supply              | ---,---,---            |
+| Circulating Supply      | 92,458,007             |
 | Block Reward            | Variable*              |
 | Min Tx Fee              | 0.0001 Ø               |
 | Algorithm               | NIST5                  |
