@@ -1,4 +1,5 @@
 ## Blockchain Technical Details
+> Up to date details about _Total Supply_ and _Circulating Supply_ can be found through our public [API Inspector](https://inspect.odinblockchain.org/api/stats).
 
 | Spec                    | Details                |
 | ----------------------- | ---------------------: |
