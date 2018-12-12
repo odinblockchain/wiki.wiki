@@ -1,6 +1,7 @@
 ODIN Blockchain has crafted a few important milestones within the Blockchain software. These milestones reflect changes in the reward system and are important to the ecosystem of Stakers, Masternode Operators, and Community Bounty enthusiasts.
 
-## Ragnarök - *the chaos phase*
+## Ragnarök
+##### *...the chaos phase*
 
 | Est. Start Date | Start Block | End Block | Block Reward | Community Bounty Fund | Masternodes | Staking     |
 |:---------------:|:-----------:|:---------:|:------------:|:---------------------:|:-----------:|:-----------:|
@@ -14,7 +15,8 @@ https://ragnarok.odinblockchain.org
 
 ONWARD~~
 
-## Valhalla - *the celebration phase* 
+## Valhalla
+##### *...the celebration phase* 
 
 | Est. Start Date | Start Block | End Block | Block Reward | Community Bounty Fund | Masternodes | Staking     |
 |:---------------:|:-----------:|:---------:|:------------:|:---------------------:|:-----------:|:-----------:|
@@ -30,7 +32,8 @@ https://valhalla.odinblockchain.org
 
 ONWARD~~
 
-## Yggdrasil - *the growth phase*
+## Yggdrasil
+##### *...the growth phase*
 
 | Est. Start Date | Start Block | End Block | Block Reward | Community Bounty Fund | Masternodes | Staking     |
 |:---------------:|:-----------:|:---------:|:------------:|:---------------------:|:-----------:|:-----------:|
