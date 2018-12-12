@@ -32,7 +32,19 @@ ONWARD~~
 
 ## Yggdrasil
 
-Information coming soon!
+| Est. Start Date | Start Block | End Block | Block Reward | Community Bounty Fund | Masternodes | Staking     |
+|:---------------:|:-----------:|:---------:|:------------:|:---------------------:|:-----------:|:-----------:|
+|01/01/2019       |139,884      |665,484    |25 Ø          |10% *(2.5Ø)*           |54% *(13.5Ø)*|36% *(9Ø)*   |
+
+In Norse mythology, Yggdrasil is an immense mythical tree that connects the nine worlds in Norse cosmology. The gods go to Yggdrasil daily to assemble at their things, traditional governing assemblies.
+
+For ODIN Blockchain, Yggdrasil is the third phase of ODIN's life where our blockchain begins to mature over the course of the new year, the first year for ODIN. Our community members have been receiving bountiful rewards since the launch and investing their own time and resources by being active in our various communities and setting up Masternodes. Starting with Yggdrasil, rewards will be reduced severely by nearly 75%.
+
+We've designed our launch reward model to provide the most treasures up front giving thanks to our active and unique community from the beginning, and supporting those that may have joined our community later on. We commend our community for staying strong and following us as we execute our mission and setup the ODIN ecosystem for the years to come.
+
+https://yggdrasil.odinblockchain.org
+
+ONWARD~~
 
 ## Midgard
 
