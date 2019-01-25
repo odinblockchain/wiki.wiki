@@ -41,7 +41,7 @@ Approximately 15-30 minutes to complete this process, depending on your typing s
 ### SSH Guide
 **If you have an SSH Key generated already, you can skip this section**.
 
-`SSH` provides a secure channel of communication between one computer and another computer. You'll need to generate and have an SSH key on your computer to authenticate yourself when you want to open up communication with your remote server. We will be using [DigitalOcean] throughout this tutorial as a reference. I always end up using the simple SSH Guide provided by Github to generate an SSH Key. Generating an SSH key provides you two files: `id_rsa` and `id_rsa.pub`. The first file is your private key, never share it with anyone you don't know! The second file is your public key. The use of these two files are to securely authenticate yourself on another machine. [View Github SSH Guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+`SSH` provides a secure channel of communication between one computer and another computer. You'll need to generate and have an SSH key on your computer to authenticate yourself when you want to open up communication with your remote server. We will be using [DigitalOcean] throughout this tutorial as a reference. We always end up using the simple SSH Guide provided by Github to generate an SSH Key. Generating an SSH key provides you two files: `id_rsa` and `id_rsa.pub`. The first file is your private key, never share it with anyone you don't know! The second file is your public key. The use of these two files are to securely authenticate yourself on another machine. [View Github SSH Guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
 ### VPS Guide
 Throughout this guide we will be using [DigitalOcean] as a reference as they provide a very easy to understand interface when it comes to "spinning" up a VPS. Their most basic VPS plan starts at $5 a month which is the min we need currently to run `odind` and begin staking ODN.
@@ -75,7 +75,7 @@ Once logged in and you have added your SSH key to your [DigitalOcean] account yo
 You will then be redirected to your Droplets Dashboard, you can click on your newly created Droplet and wait for it to finish setting up. Once it is setup, copy the IP Address (ipv4) and move to the next step!
 
 ## ODIN-Qt Installation
-Once you have setup your VPS and you have the IP address you can use to access it, open up your command prompt interface for your system. In my case, I have a Mac and I will be using iTerm (_similar to Terminal, but for l33t professionals ;P_). All lines beginning with `#` are code comments and should not be run. Everything else can be copied and pasted to be executed on your VPS.
+Once you have setup your VPS and you have the IP address you can use to access it, open up your command prompt interface for your system. In the case of this tutorial, we are using a Mac and will be using iTerm (_similar to Terminal, but for 1337 professionals ;P_). All lines beginning with `#` are code comments and should not be run. Everything else can be copied and pasted to be executed on your VPS.
 
 #### SSH into your VPS
 ```
@@ -184,7 +184,9 @@ Now that your `odind` process is running and your wallet is setup you can now ge
 odin-cli getaccountaddress primary
 ```
 
-This will output a generated ODIN address and assign it to an account ID of `primary`. The account ID is used for some `odin-cli` commands, but otherwise don't worry about it. You can view addresses stored in your wallet with `odin-cli listaddressgroupings` though your generated address may not show up until you've received a transaction. I always recommend sending a test transaction of a couple Ø to any new wallet to confirm everything is working before you send larger amounts.
+This will output a generated ODIN address and assign it to an account ID of `primary`. The account ID is used for some `odin-cli` commands, but otherwise don't worry about it. You can view addresses stored in your wallet with `odin-cli listaddressgroupings` though your generated address may not show up until you've received a transaction.
+
+# We recommend sending a test transaction of a couple Ø to any new wallet to confirm everything is working before you send larger amounts.
 
 #### Staking your Ø
 The amount of Ø you have stored in your wallet/address needs to be confirmed **100 times** before that balance can begin contributing to the PoS protocol that ODIN runs on. You may have noticed that after sending Ø to your wallet and unlocking your wallet for staking that `odin-cli getstakingstatus` may show `false` next to the `staking` property:
@@ -283,6 +285,6 @@ odin-cli walletpassphrase SUPER_SECRET_PASSPHRASE 999999 true
 ```
 
 ## Support || Questions || Feedback
-Feel free to reach out to the ODIN Team, the ODIN moderators on our Discord or Telegram, or me specifically (@Pixxl) in the Discord for help and questions! Additionally, if you have some feedback or suggestions on how I can improve this guide, please let me know!
+Feel free to reach out to the ODIN Team, the ODIN moderators on our Discord or Telegram for help and questions. Additionally, if you have feedback or suggestions on how we can improve this guide, please let us know.
 
 [DigitalOcean]: <https://m.do.co/c/3225c094a079>
