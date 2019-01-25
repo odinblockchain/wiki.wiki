@@ -1,6 +1,6 @@
 # Official ODIN Guide to a Headless ODIN Node Galaxy
 # Written by Pixxl
-###### v1.1.0 (Updated 11/06/2018)
+###### v1.1.1 (Updated 25/01/2019)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
