@@ -4,7 +4,7 @@
 - ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Guides](/odinblockchain/wiki/wiki/ODIN-Guides)
-  - [› VPS ODIN Staking](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+  - [› VPS ODIN Staking](/odinblockchain/wiki/wiki/Staking-ODIN-on-VPS)
   - [› Write OP_RETURN](/odinblockchain/wiki/wiki/How-To--OP_RETURN-Transaction-Creation)
   - [› Submit Proposal](/odinblockchain/wiki/wiki/How-To--Submit-ODIN-Proposal-Submission)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
