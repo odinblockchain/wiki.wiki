@@ -64,7 +64,7 @@ https://github.com/odinblockchain/Odin/releases
 
 `cd ~`
 
-2. From your home directory, download the latest version from the PIVX GitHub repository:
+2. From your home directory, download the latest version from the official ODIN GitHub repository:
 
 `wget https://github.com/odinblockchain/Odin/releases/download/v1.4.2/odin-1.4.2-x86_64-linux-gnu.tar.gz`
 
@@ -91,7 +91,7 @@ https://github.com/odinblockchain/Odin/releases
 
 
 ### Configuration Cont.
-8) Now on the masternodes, find the PIVX data directory here.(Linux: ~/.odin)
+8) Now on the masternodes, find the ODIN data directory here.(Linux: ~/.odin)
 
 `cd ~/.odin`
 
