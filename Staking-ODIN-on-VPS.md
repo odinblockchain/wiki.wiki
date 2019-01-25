@@ -19,10 +19,8 @@ We are referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to D
 - **odind** - The headless ODIN Blockchain wallet;
 - **odin-cli** - The way you can talk to the running ODIN Blockchain process;
 
-#### [› Staking ODIN on a VPS](/odinblockchain/wiki/wiki/Glossary)
-
 #### Estimated Time
-TBD
+Approximately 15-30 minutes to complete this process, depending on your typing speed. 
 
 #### Guide Contents
 1. SSH Basics
