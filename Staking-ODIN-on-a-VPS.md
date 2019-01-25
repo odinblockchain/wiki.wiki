@@ -1,12 +1,11 @@
-This is a modified version of the original *"Pixxl's Guide to the Headless Obsidian Node Galaxy"* [source](https://github.com/obsidianproject/Obsidian-Qt/wiki/Setting-up-a-VPS-to-stake-your-Obsidian!-~@Pixxl)
-
-# Pixxl's Guide to the Headless ODIN Node Galaxy
+# Official ODIN Guide to a Headless ODIN Node Galaxy
+# Written by Pixxl
 ###### v1.1.0 (Updated 11/06/2018)
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
-#### Transparency + Free Credits!
-I will be referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to DO are a referral link which will give you $100 of free Credit for your DO account for 60 days. The lowest tier VPS is $5 a month, which is what I used to create this guide. I have no affiliation with [DigitalOcean]. Making an account on DO through my referral link gives me server credit if you continue their service which help support my projects :). Donations and Tips are welcomed if you find me on the [ODIN Slack](https://discord.me/odinblockchain) (@Pixxl) or by sending Ø to my address at the bottom of this guide.
+#### Free Hosting Credits from Digital Ocean!
+We are referencing [DigitalOcean] (*"DO"*) throughout this guide. All links to DO are a referral link which will give you $100 of free Credit for your DO account for 60 days. The lowest tier VPS is $5 a month, which has been used to create this guide. Making an account on DO through the referral link here will ultimately give the ODIN project a $25 credit if you end up paying for their service in future.
 
 #### Key Terminology
 - **Ø** - A representation of ODIN as a digital currency, 1 Ø = 1 ODIN;
@@ -43,6 +42,8 @@ TBD
 
 ### SSH Guide
 **If you have an SSH Key generated already, you can skip this section**.
+
+https://m.do.co/c/3225c094a079
 
 `SSH` provides a secure channel of communication between one computer and another computer. You'll need to generate and have an SSH key on your computer to authenticate yourself when you want to open up communication with your remote server. We will be using [DigitalOcean] throughout this tutorial as a reference. I always end up using the simple SSH Guide provided by Github to generate an SSH Key. Generating an SSH key provides you two files: `id_rsa` and `id_rsa.pub`. The first file is your private key, never share it with anyone you don't know! The second file is your public key. The use of these two files are to securely authenticate yourself on another machine. [View Github SSH Guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
@@ -288,19 +289,4 @@ odin-cli walletpassphrase SUPER_SECRET_PASSPHRASE 999999 true
 ## Support || Questions || Feedback
 Feel free to reach out to the ODIN Team, the ODIN moderators on our Discord or Telegram, or me specifically (@Pixxl) in the Discord for help and questions! Additionally, if you have some feedback or suggestions on how I can improve this guide, please let me know!
 
-## Donations
-If you are feeling generous I appreciate any tips you send my way! They will help pay for the relentless amount of caffeine I consume, and keep me up coding through the night.
-
-#### ODIN Address
-`oRBmwLiCxvqFGdwzuEEbwFiStuadN8zpXM`
-
-#### Ethereum + other ERC20 tokens
-`0xf4AC2333D03c96Ef0beA27d37ac3c73935590Dd9`
-
-#### Bitcoin
-`1Pg85SxzJhujpYe1TZiMDuMb8Rn99PmAa7`
-
-#### Litecoin
-`LbJijfPg7JsrtW5zfeLv8QHoh5x5jkcy7V`
-
-[DigitalOcean]: <https://m.do.co/c/cfe4fcc74d9a>
+[DigitalOcean]: <https://m.do.co/c/3225c094a079>
