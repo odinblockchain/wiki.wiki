@@ -5,7 +5,7 @@ The following list are seeding nodes available and supported by the ODIN Governa
 # San Francisco
 sfo1.odinblockchain.org
 
-# Chicago
+# Chicago `offline`
 chi1.odinblockchain.org
 
 # New York City
@@ -14,21 +14,21 @@ nyc1.odinblockchain.org
 # London
 lon1.odinblockchain.org
 
-# Amsterdam
+# Amsterdam `offline`
 ams1.odinblockchain.org
 
 # Frankfurt
 fra1.odinblockchain.org
 
-# Bangalore
+# Bangalore `offline`
 blr1.odinblockchain.org
 
 # Singapore
 sgp1.odinblockchain.org
 
-# Sydney
+# Sydney `offline`
 syd1.odinblockchain.org
 
-# Tokyo
+# Tokyo `offline`
 tyo1.odinblockchain.org
 ```
