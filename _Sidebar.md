@@ -20,7 +20,7 @@
 - ~~[Mining ODIN](/odinblockchain/wiki/wiki/Mining-ODIN)~~ WIP
 - [Masternodes](/odinblockchain/wiki/wiki/ODIN-Masternodes)
   - [Setup](/odinblockchain/wiki/wiki/Masternode-Installation)
-- ~~[Clients](/odinblockchain/wiki/wiki/ODIN-Clients)~~ WIP
+- [Clients](/odinblockchain/wiki/wiki/ODIN-Clients)
 
 ## Blockchain
 - [About ODIN](/odinblockchain/wiki/wiki/Blockchain-Summary)
