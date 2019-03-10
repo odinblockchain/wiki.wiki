@@ -12,7 +12,7 @@
 
 ## Foundation/Org
 - [About](/odinblockchain/wiki/wiki/ODIN-Introduction)
-- ~~[Current Governance](/odinblockchain/wiki/wiki/Current-Governance)~~ WIP
+- [Current Governance](/odinblockchain/wiki/wiki/Current-Governance)
 - ~~[Future Governance](/odinblockchain/wiki/wiki/Future-Governance)~~ WIP
 - [Collaborators](/odinblockchain/wiki/wiki/ODIN-Collaborators)
 
