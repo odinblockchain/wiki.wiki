@@ -6,7 +6,7 @@ The foundation aims to facilitate the key features of the ODIN Ecosystem: **Deve
 #### [› Read more about the Future Governance](/odinblockchain/wiki/wiki/Future-Governance)
 
 ## Core Team
-* Stub! Review current core team members
+The Core Team is compromised of ODIN Collaborators. These people bring value into the project and blockchain by creating useful applications, beautiful designs, or offering support for technical issues or questions. Check out the current list of collaborators [here](/odinblockchain/wiki/wiki/ODIN-Collaborators).
 
 
 ### Technology Lead
