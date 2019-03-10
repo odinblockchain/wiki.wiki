@@ -14,9 +14,18 @@ If you are interested in obtaining your first ODIN you can:
 ## Supported Cryptocurrency Exchanges
 ODIN is currently available on the following exchanges and is traded with the ODIN ticker symbol:
 
-| Exchange  | Traded Pair |
-| --------- |:-----------:|
+| Exchange | Traded Pair |
+| -------- | ------------| 
+| [Altilly](https://www.altilly.com/market/ODIN_BTC) | `ODIN/BTC` `ODIN/ETH` |
+| [CryptoBridge](https://wallet.crypto-bridge.org/market/BRIDGE.ODIN_BRIDGE.BTC) | `ODIN/BTC` |
+| [BlockNet](https://blocknet.co/block-dx/) | `ODIN/BTC` |
+
+
 
 ## Trading and price analytics
 
-#### [› Soon™](https://coinmarketcap.com/)\
+| App/Website |
+| -------- |
+| [CoinGecko](https://www.coingecko.com/en/coins/odin-blockchain) |
+| [Delta](https://delta.app/) |
+| [Blockfolio](https://blockfolio.com/) |
