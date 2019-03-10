@@ -11,7 +11,7 @@
 - [CC0 License](/odinblockchain/wiki/wiki/CC0-License)
 
 ## Foundation/Org
-- ~~[About](/odinblockchain/wiki/wiki/ODIN-Introduction)~~ Stub
+- [About](/odinblockchain/wiki/wiki/ODIN-Introduction)
 - ~~[Current Governance](/odinblockchain/wiki/wiki/Current-Governance)~~ WIP
 - ~~[Future Governance](/odinblockchain/wiki/wiki/Future-Governance)~~ WIP
 - [Collaborators](/odinblockchain/wiki/wiki/ODIN-Collaborators)
