@@ -1,14 +1,15 @@
 ## Installation
 
 ### Qt GUI Wallet
-1. #### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
+
+#### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
 
 ### Headless (non-GUI)
 There are 3 ways to install `odind`:
 
-1. #### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
-2. #### [› Compiling from source](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
-3. #### [› Using docker](/odinblockchain/wiki/wiki/odin-client--docker) 
+#### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
+#### [› Compiling from source](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+#### [› Using docker](/odinblockchain/wiki/wiki/odin-client--docker) 
 
 ## Configuration
 After installation regardless of platform perform the following steps:
