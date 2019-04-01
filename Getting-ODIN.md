@@ -29,3 +29,15 @@ ODIN is currently available on the following exchanges and is traded with the OD
 | [CoinGecko](https://www.coingecko.com/en/coins/odin-blockchain) |
 | [Delta](https://delta.app/) |
 | [Blockfolio](https://blockfolio.com/) |
+
+#### Interested in tracking ODIN?
+
+We're developing an extremely useful API service to hook into key details about our blockchain and lookup addresses, transactions, and more!
+
+If you're looking for pure ODIN Stats, please use the urls below which point direct to our source. The `raw` endpoints provide data in a raw string format.
+
+| Endpoint | Description | Response Type |
+| -------- | ----------- | ------------- |
+| [Stats](https://inspect.odinblockchain.org/api/stats) | All stats for ODIN | `JSON` |
+| [Circulating Supply](https://inspect.odinblockchain.org/api/raw/circulating_supply) | Only the circulating supply | `RAW` `string` |
+###### *API Source: https://inspect.odinblockchain.org/api/*
