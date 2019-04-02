@@ -1,0 +1,6 @@
+# ODIN.chat
+###### For more information please visit [https://odin.chat/](https://odin.chat/)
+
+> We are beginning to hit a breaking point on the abuse of user privacy by large companies, and we're finally starting to assess what information about an individual should be theirs to own. There are limited tools available to bring trust and security to the hands of the mobile world, and a few projects have sprung up to take aim at this problem. ODIN.chat is not just an application that will offer a secure means of communication through end-to-end encryption, but a piece of a larger ecosystem that is ODIN Blockchain. *- Pixxlated*
+
+> We've envisioned ODIN.chat as our first working proof of concept, and first of many applications aimed at protecting user privacy and information. ODIN.chat builds upon the industry leading cryptographic protocol known as "Signal Protocol" and has packaged it into a versatile mobile framework. This allows a user to tie their identity to an ODIN address, removing the need to identify someone by their phone number which is a prime target for the real world. *- Pixxlated*
