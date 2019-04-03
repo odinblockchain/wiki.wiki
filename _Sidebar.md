@@ -26,8 +26,8 @@
 ## Blockchain
 - [About ODIN](/odinblockchain/wiki/wiki/Blockchain-Summary)
 - [Consensus Details](/odinblockchain/wiki/wiki/Blockchain-Consensus)
-- ~~[Blockchain Specs](/odinblockchain/wiki/wiki/Blockchain-Spec)~~ WIP
-- ~~[Blockchain Reward Spec](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)~~ WIP
+- [Blockchain Specs](/odinblockchain/wiki/wiki/Blockchain-Spec)
+- [Blockchain Reward Spec](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)
 - [Blockchain Seeds](/odinblockchain/wiki/wiki/ODIN-Blockchain-Seeds)
 
 ## Development
