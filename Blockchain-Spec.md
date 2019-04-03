@@ -3,6 +3,7 @@
 
 | Spec                    | Details                |
 | ----------------------- | ---------------------: |
+| Asset Name              | ODIN Blockchain        |
 | Trading Symbol          | ODIN                   |
 | Currency Symbol         | Ø                      |
 | Premine                 | 99,000,000             |
