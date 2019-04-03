@@ -6,6 +6,7 @@
 | Asset Name              | ODIN Blockchain        |
 | Trading Symbol          | ODIN                   |
 | Currency Symbol         | Ø                      |
+| Decimal Places          | 8                      |
 | Premine                 | 99,000,000             |
 | Total Supply            | 109,340,185            |
 | Max Supply              | ---,---,---            |
