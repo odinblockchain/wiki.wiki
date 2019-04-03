@@ -24,15 +24,16 @@ ODIN is currently available on the following exchanges and is traded with the OD
 
 ## Trading and price analytics
 
-| Websites |
-| -------- |
+| Websites                                                        |
+| --------------------------------------------------------------- |
 | [CoinGecko](https://www.coingecko.com/en/coins/odin-blockchain) |
-| [Blockspot.io](https://blockspot.io/coin/odin-blockchain/) |
-| [LastCrypto](https://lastcrypto.com/coins/odin-blockchain) |
+| [Blockspot.io](https://blockspot.io/coin/odin-blockchain/)      |
+| [LastCrypto](https://lastcrypto.com/coins/odin-blockchain)      |
 
-| Phone Apps |
-| [Delta](https://delta.app/) |
-| [Blockfolio](https://blockfolio.com/) |
+| Phone Apps                                   |
+| -------------------------------------------- |
+| [Delta](https://delta.app/)                  |
+| [Blockfolio](https://blockfolio.com/)        |
 
 #### Interested in tracking ODIN?
 
