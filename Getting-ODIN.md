@@ -30,6 +30,7 @@ ODIN is currently available on the following exchanges and is traded with the OD
 | [CoinCodex](https://coincodex.com/crypto/odin-blockchain/)      |
 | [Blockspot.io](https://blockspot.io/coin/odin-blockchain/)      |
 | [LastCrypto](https://lastcrypto.com/coins/odin-blockchain)      |
+| [CoinLib](https://coinlib.io/coin/ODIN/ODIN+Blockchain)         |
 
 | Phone Apps                                   |
 | -------------------------------------------- |
