@@ -5,6 +5,9 @@ All responses are formatted as `JSON` and include a `status` property which shou
 
 For any endpoint that has a piece of the URI that starts with a colon (`:any`) replace it with a value that should be used.
 
+## Official Mainnet API URL
+> https://inspect.odinblockchain.org
+
 ### General Endpoints
 
 | Endpoint Name | Endpoint URI | Example Link |
