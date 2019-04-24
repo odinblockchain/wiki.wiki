@@ -1,10 +1,8 @@
-_Note that you should only buy ODIN (or any cryptocurrency) with risk capital, i.e. money that you can afford to lose, due to the volatile nature of ODIN and current cryptocurrencies._
-
 # Obtaining ODIN coin
 If you are interested in obtaining your first ODIN you can:
 * Purchase ODIN through an exchange ODIN is supported on;
 * Contribute back to ODIN in a meaningful way
-  * Our community often sends eachother ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
+  * Our community often sends each other ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
 * Staking your ODIN balance through our ODIN-QT Wallet
   * This requires an ODIN balance to start with
 
