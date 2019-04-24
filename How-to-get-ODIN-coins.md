@@ -1,10 +1,6 @@
-# Obtaining ODIN coin
-If you are interested in obtaining your first ODIN you can:
-* Purchase ODIN through an exchange ODIN is supported on;
 * Contribute back to ODIN in a meaningful way
-  * Our community often sends each other ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
-* Staking your ODIN balance through our ODIN-QT Wallet
-  * This requires an ODIN balance to start with
+* Our community often sends each other ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
+* Staking your ODIN balance through our ODIN-QT Wallet (requires an ODIN balance)
 
 #### [› Learn more about our available Wallets/Clients](/odinblockchain/wiki/wiki/ODIN-Clients)
 #### [› Learn more about staking](/odinblockchain/wiki/wiki/Blockchain-Consensus)
@@ -17,8 +13,6 @@ ODIN is currently available on the following exchanges and is traded with the OD
 | [Altilly](https://www.altilly.com/market/ODIN_BTC) | `ODIN/BTC` `ODIN/ETH` |
 | [CryptoBridge](https://wallet.crypto-bridge.org/market/BRIDGE.ODIN_BRIDGE.BTC) | `ODIN/BTC` |
 | [BlockNet](https://blocknet.co/block-dx/) | `ODIN/BTC` |
-
-
 
 ## Trading and price analytics
 
@@ -39,7 +33,7 @@ ODIN is currently available on the following exchanges and is traded with the OD
 
 We're developing an extremely useful API service to hook into key details about our blockchain and lookup addresses, transactions, and more!
 
-If you're looking for pure ODIN Stats, please use the urls below which point direct to our source. The `raw` endpoints provide data in a raw string format.
+If you're looking for pure ODIN Stats, please use the URLs below which point directly to our source. The `raw` endpoints provide data in a raw string format.
 
 | Endpoint | Description | Response Type |
 | -------- | ----------- | ------------- |
