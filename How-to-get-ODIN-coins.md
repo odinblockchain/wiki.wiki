@@ -24,10 +24,10 @@ ODIN is currently available on the following exchanges and is traded with the OD
 | [LastCrypto](https://lastcrypto.com/coins/odin-blockchain)      |
 | [CoinLib](https://coinlib.io/coin/ODIN/ODIN+Blockchain)         |
 
-| Phone Apps                                   |
-| -------------------------------------------- |
-| [Delta](https://delta.app/)                  |
-| [Blockfolio](https://blockfolio.com/)        |
+| Phone Apps                                     |
+| ---------------------------------------------- |
+| [Delta](https://delta.app/)                    |
+| [Blockfolio](https://blockfolio.com/coin/ODIN) |
 
 #### Interested in tracking ODIN?
 
