@@ -1,5 +1,4 @@
-# Masternode Proposals: How to submit a proposal to the ODIN Blockchain through the GUI console
-A guide presented to you by Danny ("Pelsjager").
+# Masternode Proposals: How to submit a proposal to the ODIN Blockchain through the GUI console.
 
 ### Important notes
 1. The network requires time to finalize the budgets. As such, any proposal must be submitted at least 48 hours before the next superblock. To ensure you are compliant with the time restrictions, simply calculate the amount of time left.
@@ -60,7 +59,7 @@ Result:
 > - How the goal will be achieved
 > - Why the funds are required in achieving this goal
 
-> Note: The urls have a 64 character limit. If this poses a problem in submitting the proposal, please send @Pelsjager a message to get your URL shrunk through odin.ly
+> Note: The urls have a 64 character limit. If this poses a problem in submitting the proposal, please talk with the community moderators on our Discord and Telegram channels.
 
 `Payment-count`
 > This is the number of payments you wish to receive. These payments will be created to your address each month, for the entire duration of your proposal.
