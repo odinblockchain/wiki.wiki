@@ -11,6 +11,7 @@ ODIN is currently available on the following exchanges and is traded with the OD
 | Exchange | Traded Pair |
 | -------- | ------------| 
 | [Altilly](https://www.altilly.com/market/ODIN_BTC) | `ODIN/BTC` `ODIN/ETH` |
+| [SwiftEx](https://swiftex.co/trading/odin-btc) | `ODIN/BTC` `ODIN/MYNT` |
 | [CryptoBridge](https://wallet.crypto-bridge.org/market/BRIDGE.ODIN_BRIDGE.BTC) | `ODIN/BTC` |
 | [BlockNet](https://blocknet.co/block-dx/) | `ODIN/BTC` |
 
