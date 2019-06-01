@@ -5,7 +5,7 @@ This is the official ODIN wiki, which covers a range of topics including technic
 
 The aim of the wiki is to provide accurate information for everyone interested in collaborating and contributing to further develop and evolve the ODIN ecosystem.
 
-###[For a summary of ODIN please read the current Whitepaper](https://drive.google.com/file/d/1MkCNrSS4ldVDk5dtIGEV44r2_60wrSxx/view)
+### [For a summary of ODIN please read the current Whitepaper](https://drive.google.com/file/d/1MkCNrSS4ldVDk5dtIGEV44r2_60wrSxx/view)
 
 #### 📣 Contributing Content ~~
 The ODIN developer communities are welcome to contribute and submit changes to existing information and documentation across all areas of the Technical Wiki. The initial 'living documentation' is content that has been provided by existing community collaborators. Please bear in mind not every bit of content in this wiki is FINAL. Some pages are theoretical or in the draft, and have been published to serve as a guide, to achieve the future vision for ODIN.
