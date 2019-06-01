@@ -1,17 +1,13 @@
 # The ODIN Decentralised Platform (ODP)
-The ODP is the backbone of the OE. It consists of a set of systems that act as critical components, and protocols for multiple user facing applications. Developers can easily integrate and leverage these systems as stress-tested building blocks when developing their on-chain DApps, or off-chain apps.
-
-#### [› Read more about the OE](/odinblockchain/wiki/wiki/OE-ODIN-Ecosystem)
+The ODP aims to be the backbone of the ODIN Ecosystem. Consisting of a set of systems which will act as critical components and protocols for multiple user-facing applications, the aim is for developers to more easily integrate and leverage these systems as stress-tested building blocks when developing applications integrated with ODIN.
 
 ## ODP Entities
 
 ### The ODIN Blockchain
-The ODIN blockchain comes as both a fork of the legacy blockchain Obsidian, and an upgrade for proper infrastructure development. It is an independent blockchain allowing full control by the OCT and contributing developer community within ODIN.
+The ODIN blockchain allows full control by the OCT and contributing developer community within ODIN.
 
-#### [› Read More about the ODIN Blockchain](/odinblockchain/wiki/wiki/Blockchain-Summary)
-
-### The ODIN Coin
-The ODIN coin (ODIN) is the Proof-of-Stake (PoS) coin that is generated through the ODIN Blockchain. ODIN is thus the native currency used throughout the OE and is aimed, as much as OE is, for mass adoption and real-world utilisation. This facilitator of value will be promoted via the broad distribution of the ODIN Secure Messenger (ODM) and through the implementation of technologies such as Atomic Swap and partnerships with strategic partners in the exchange and payment gateway spaces.
+### ODIN Coin
+ODIN coin is a Proof-of-Stake (PoS) coin generated through the ODIN Blockchain. ODIN is the native currency used throughout the OE and is aimed, as much as OE is, for mass adoption and real-world utilization. This facilitator of value will be promoted via the broad distribution of the ODIN Secure Messenger (ODM) and through the implementation of technologies such as Atomic Swap and partnerships with strategic partners in the exchange and payment gateway spaces.
 
 #### [› Read More about the ODIN Coin](/odinblockchain/wiki/wiki/ODIN-Introduction)
 
