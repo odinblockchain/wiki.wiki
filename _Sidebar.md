@@ -1,7 +1,6 @@
 ## Basics
 - [Home](/odinblockchain/wiki/wiki/)
 - [Getting ØDIN](/odinblockchain/wiki/wiki/How-to-get-ODIN-coins)
-- ~~[FAQs](/odinblockchain/wiki/wiki/FAQ)~~ Stub
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Guides](/odinblockchain/wiki/wiki/ODIN-Guides)
   - [› VPS ODIN Staking](/odinblockchain/wiki/wiki/Staking-ODIN-on-VPS)
@@ -14,8 +13,6 @@
 - [About](/odinblockchain/wiki/wiki/ODIN-Introduction)
 - [Distribution](/odinblockchain/wiki/wiki/ODIN-Distribution)
 - [Current Governance](/odinblockchain/wiki/wiki/Current-Governance)
-- ~~[Future Governance](/odinblockchain/wiki/wiki/Future-Governance)~~ WIP
-- [Collaborators](/odinblockchain/wiki/wiki/ODIN-Collaborators)
 
 ## Infrastructure
 - ~~[Mining ODIN](/odinblockchain/wiki/wiki/Mining-ODIN)~~ WIP
@@ -29,10 +26,6 @@
 - [Blockchain Specs](/odinblockchain/wiki/wiki/Blockchain-Spec)
 - [Blockchain Reward Spec](/odinblockchain/wiki/wiki/ODIN-Blockchain--Rewards)
 - [Blockchain Seeds](/odinblockchain/wiki/wiki/ODIN-Blockchain-Seeds)
-
-## Development
-- ~~Contributing~~ Stub
-- ~~Ongoing Projects~~ Stub
 
 ## [ODIN Ecosystem (ØE)](/odinblockchain/wiki/wiki/OE-ODIN-Ecosystem)
 - [ODIN Decentralised Platform (ØDP)](/odinblockchain/wiki/wiki/ODP-ODIN-Decentralised-Platform)
