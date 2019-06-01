@@ -1,11 +1,11 @@
 ## Basics
 - [Home](/odinblockchain/wiki/wiki/)
-- [Getting ØDIN](/odinblockchain/wiki/wiki/How-to-get-ODIN-coins)
 - [Glossary](/odinblockchain/wiki/wiki/Glossary)
 - [Guides](/odinblockchain/wiki/wiki/ODIN-Guides)
   - [› VPS ODIN Staking](/odinblockchain/wiki/wiki/Staking-ODIN-on-VPS)
   - [› Write OP_RETURN](/odinblockchain/wiki/wiki/How-To--OP_RETURN-Transaction-Creation)
   - [› Submit Proposal](/odinblockchain/wiki/wiki/How-To--Submit-ODIN-Proposal-Submission)
+- [Getting ØDIN](/odinblockchain/wiki/wiki/How-to-get-ODIN-coins)
 - [Acknowledgements](/odinblockchain/wiki/wiki/Acknowledgements)
 - [CC0 License](/odinblockchain/wiki/wiki/CC0-License)
 
