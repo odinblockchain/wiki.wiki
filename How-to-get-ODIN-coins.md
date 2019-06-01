@@ -1,3 +1,5 @@
+Before you go any further, please ensure you have [read the current ODIN Whitepaper](https://drive.google.com/file/d/1MkCNrSS4ldVDk5dtIGEV44r2_60wrSxx/view)
+
 * Contribute back to ODIN in a meaningful way
 * Our community often sends each other ODIN as a "tip" for providing some value or service back to the ODIN Ecosystem, what can you offer that would incline a member to tip you?
 * Staking your ODIN balance through our ODIN-QT Wallet (requires an ODIN balance)
