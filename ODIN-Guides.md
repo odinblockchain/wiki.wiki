@@ -2,7 +2,7 @@
 Below you will find a list of user contributed or official guides related to the ODIN Ecosystem. If you have material you wish to contribute and are unable to, please reach out to us on any of our social communities!
 
 ## Staking Related
-#### [› Staking ODIN on a VPS](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+#### [› Staking ODIN on a VPS](/odinblockchain/wiki/wiki/Staking-ODIN-on-VPS)
 
 ## Blockchain Related
 #### [› Write OP_RETURN on ODIN](/odinblockchain/wiki/wiki/How-To--OP_RETURN-Transaction-Creation)
