@@ -8,7 +8,7 @@
 There are 3 ways to install `odind`:
 
 #### [› From ODIN Releases Page](/odinblockchain/odin/releases/)
-#### [› Compiling from source](/odinblockchain/wiki/wiki/Staking-ODIN-on-a-VPS)
+#### [› Compiling from source](/odinblockchain/wiki/wiki/Staking-ODIN-on-VPS)
 #### [› Using docker](/odinblockchain/wiki/wiki/odin-client--docker) 
 
 ## Configuration
