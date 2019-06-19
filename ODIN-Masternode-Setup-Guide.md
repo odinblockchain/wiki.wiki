@@ -1,4 +1,13 @@
+
+> ## UPDATE:  Please use this more simple setup guide while we update this main wiki.
+> [mrblister's Master Node setup guide](https://github.com/odinblister/odin/blob/master/mn_guide.pdf)
+> (This PDF guide is the fastest way to get a master node up and running!)
+
+
+***
+
 ### Contents
+
 * [Introduction](https://github.com/odinblockchain/wiki/wiki/_new#introduction)
 * [Configuration of your Control Wallet](https://github.com/odinblockchain/wiki/wiki/_new#configuration)
    * [VPS Remote Wallet Install](https://github.com/odinblockchain/wiki/wiki/_new#vps-remote-wallet-install)
