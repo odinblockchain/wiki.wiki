@@ -152,6 +152,10 @@ So, here we have again:
 # Preparing the Receiving Wallet
 Now that we have created the proposal and submitted it to the network, it’s time to prepare the wallet that is to receive the payments once the proposals pass. If the wallet is not prepared, the network will not know where the coins need to go. In this event, the coins will never be minted, as there is no proper destination for them to go to.
 
+The address sent with the proposal is the one you created and wish to receive the payment ODIN into. The whole voting governance requires at least ONE wallet in general across the entire chain to (at the time of the superblock) be unlocked, have a special flag set to true in the config, and have an additional 50 ODIN to submit the final budget.
+
+Anyone can create this receiving wallet to process the payment against the receiving address.  This is a decentralized process to ensure anyone can do this action to ensure the month's budgets get properly submitted and funded. The person who sets up this "final budget submission" wallet does NOT receive any coins (unless they themselves have a proposal that will be funded).  They simply support the processing of that budget.
+
 In the ODIN install folder is a file called `odin.conf`.
 
 This file needs to be opened with a text editor, and the following text must be entered:
