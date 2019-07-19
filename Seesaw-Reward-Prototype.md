@@ -45,9 +45,3 @@ As ODIN Blockchain is a collaborative chain and effort, we want to ensure there 
 | Yggdrasil | 139,884     | 665,484   | 10                | 60                  | 30               | 25              | 2.5            | 13.5              | 9             |
 | Midgard   | 665,485     | 1,192,525 | 15                | 60                  | 25               | 20              | 3              | 10.2              | 6.8           |
 | Nidhogg   | 1,192,525   | ∞         | 20                | 60                  | 20               | 15              | 3              | 7.2               | 4.8           |
-
-
-## Comparable blockchains with "Seesaw Rewards"
-
-### PIVX
-#### [Source](https://satoshiwatch.com/coins/pivx/in-depth/pivx-seesaw-reward-balance-system/)
