@@ -41,7 +41,7 @@ We want to give the most value and rewards to those contributing greatly to the 
 As ODIN Blockchain is a collaborative chain and effort, we want to ensure there is more potential funds made available to continue supporting powerful and creative initiatives.
 
 | Name      | Block Start | Block End | Proposal % Alloc. | Masternode % Alloc. | Staking % Alloc. | Block Value Sum | Ø For Proposal | Ø For Masternodes | Ø For Staking |
-| --------- | ----------- | --------- | ----------------- | ------------------- | ---------------- | --------------- | -------------- | ----------------- | ------------- |
+| --------- | ----------- | --------- | -----------------: | -------------------: | ----------------: | ---------------: | --------------: | -----------------: | -------------: |
 | Yggdrasil | 139,884     | 665,484   | 10                | 60                  | 30               | 25              | 2.5            | 13.5              | 9             |
 | Midgard   | 665,485     | 1,192,525 | 15                | 60                  | 25               | 20              | 3              | 10.2              | 6.8           |
 | Nidhogg   | 1,192,525   | ∞         | 20                | 60                  | 20               | 15              | 3              | 7.2               | 4.8           |
