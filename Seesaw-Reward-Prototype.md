@@ -14,7 +14,7 @@ If during a given month 100% of the available Proposal rewards are not used, _th
 
 #### Masternode Reward Calculation:
 
-![masternodeReward = (blockReward-budgetAllocation) * (masternodeAllocPercent/100);](https://latex.codecogs.com/gif.latex?%5Cinline%20masternodeReward%20%3D%20%28blockReward-budgetAllocation%29%20*%20%masternodeAllocPercent/100%29%3B)
+![masternodeReward = (blockReward-budgetAllocation) * (masternodeAllocPercent/100);](https://latex.codecogs.com/gif.latex?%5Cinline%20masternodeReward%20%3D%20%28blockReward-budgetAllocation%29%20*%20%28masternodeAllocPercent/100%29%3B)
 
 #### Staking Reward Calculation:
 
