@@ -11,7 +11,7 @@ In Norse mythology, Ragnarök is a series of future events, including a great ba
 
 For ODIN Blockchain, Ragnarök is the Launch Staking Period set for the month of October 2018 where staking rewards are at the **highest**. This period is followed by Valhalla which will last through the end of 2018. This period is a time of celebration and chaos as eligible individuals who have setup an ODIN Claim will begin withdrawing their ODIN Coins and setting up their Wallets and Masternodes.
 
-https://ragnarok.odinblockchain.org
+[http://ragnarok.odinblockchain.org](http://ragnarok.odinblockchain.org)
 
 ONWARD~~
 
@@ -28,7 +28,7 @@ For ODIN Blockchain, Valhalla is the second phase of ODIN's life where we contin
 
 During this period we celebrate the efforts done to get to this point across the team, community moderators, and collaborators that are helping ODIN grow. This celebration is seen through the relatively high reward of **95 Ø** that will remain in effect until the start of the year of Yggdrasil.
 
-https://valhalla.odinblockchain.org
+[http://valhalla.odinblockchain.org](http://valhalla.odinblockchain.org)
 
 ONWARD~~
 
@@ -45,7 +45,7 @@ For ODIN Blockchain, Yggdrasil is the third phase of ODIN's life where our block
 
 We've designed our launch reward model to provide the most treasures up front giving thanks to our active and unique community from the beginning, and supporting those that may have joined our community later on. We commend our community for staying strong and following us as we execute our mission and setup the ODIN ecosystem for the years to come.
 
-https://yggdrasil.odinblockchain.org
+[http://yggdrasil.odinblockchain.org](http://yggdrasil.odinblockchain.org)
 
 ONWARD~~
 
