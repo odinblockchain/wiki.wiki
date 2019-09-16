@@ -31,7 +31,7 @@ For any endpoint that has a piece of the URI that starts with a colon (`:any`) r
 
 | Endpoint Name | Endpoint URI | Example Link |
 | ------------- | ------------ | ------------ |
-| `api/metric/balancesGT/:amount` | Query to count number of addresses with balances exceeding an given amount | [Open](https://inspect.odinblockchain.org/api/metrics/balancesGT/1000) |
+| `api/metrics/balancesGT/:amount` | Query to count number of addresses with balances exceeding an given amount | [Open](https://inspect.odinblockchain.org/api/metrics/balancesGT/1000) |
 
 ### Address Endpoints
 
