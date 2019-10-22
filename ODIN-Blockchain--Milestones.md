@@ -50,8 +50,17 @@ We've designed our launch reward model to provide the most treasures up front gi
 ONWARD~~
 
 ## Midgard
+##### *...the maturity phase*
 
-Information coming soon!
+| Est. Start Date | Start Block | End Block | Block Reward | Community Bounty Fund | Masternodes | Staking     |
+|:---------------:|:-----------:|:---------:|:------------:|:---------------------:|:-----------:|:-----------:|
+|01/01/2020       |665,485      |1,192,525  |20 Ø          |10% *(2 Ø)*            |60% *(12 Ø)* |30% *(6 Ø)*  |
+
+In Norse mythology, Midgard is the name for Earth. It is one of the Nine Worlds and the only that is completely visible to mankind.
+
+For ODIN Blockchain, Midgard marks the first full year of a stable blockchain in terms of reward structure and network growth. Throughout the past year, the team has defined the internal governance model and began to grow the technology and products that will become synonymous with the ODIN brand. When Midgard activates around January 1, 2020 – the total block reward will decrease by 20%.
+
+ONWARD~~
 
 ## Nidhogg
 
