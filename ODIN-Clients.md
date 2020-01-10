@@ -2,15 +2,15 @@
 
 ## ODIN-QT Wallet
 You can find the latest ODIN-QT wallets here
-[GitHub Release](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2). These are the graphical user interfaces (GUI) that allow you to interact with the ODIN Blockchain. Please find your OS in the chart below and download the respective file name from the linked release page. Direct downloads are not available on this page to ensure you download a safe version of the wallet.
+[GitHub Release - v1.6.6](https://github.com/odinblockchain/Odin/releases/tag/v1.6.6). These are the graphical user interfaces (GUI) that allow you to interact with the ODIN Blockchain. Please find your OS in the chart below and download the respective file name from the linked release page. Direct downloads are not available on this page to ensure you download a safe version of the wallet.
 
 | Operating System | GitHub Download Link |
 | ---------------- | -------------------- |
-| Linux | [odin-1.4.2-x86_64-linux-gnu.tar.gz](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
-| Mac (OSX) | [odin-1.4.2-osx.dmg](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
-| Mac (High Sierra+) | [odin-1.4.2-osx-high-sierra.dmg](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
-| Windows 32 | [odin-1.4.2-win32.zip](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
-| Windows 64 | [odin-1.4.2-win64.zip](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
+| Linux | [odin-1.6.6-x86_64-linux-gnu.tar.gz](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-x86_64-linux-gnu.tar.gz) |
+| Mac (OSX) | [odin-1.6.6-osx.dmg](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-osx.dmg) |
+| Mac (High Sierra+) | [odin-1.6.6-osx-high-sierra.dmg](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-osx-high-sierra.dmg) |
+| Windows 32 | [odin-1.6.6-win32.zip](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-win32.zip) |
+| Windows 64 | [odin-1.6.6-win64.zip](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-win64.zip) |
 
 
 ## ODIN Wallet Binary
@@ -28,4 +28,4 @@ This is the Command Line Interface (CLI) for the ODIN Blockchain. If you have th
 
 | Operating System | GitHub Download Link |
 | ---------------- | -------------------- |
-| Linux | [odin-1.4.2-x86_64-linux-gnu.tar.gz](https://github.com/odinblockchain/Odin/releases/tag/v1.4.2) |
+| Linux | [odin-1.6.6-x86_64-linux-gnu.tar.gz](https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-x86_64-linux-gnu.tar.gz) |
