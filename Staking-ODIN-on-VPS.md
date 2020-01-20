@@ -1,6 +1,6 @@
 # Official ODIN Guide to a Headless ODIN Node Galaxy
 ## Guide written by Pixxl
-###### v1.1.1
+###### v1.1.2
 
 So you've decided to stake your ODIN on a machine other than your sweet gaming rig, or your grandma's beat up Windows 95? Excellent, well hopefully by the end of this walkthrough you'll have a super sleek Ubuntu Virtual Private Server (*"VPS"*) setup and running [ODIN-Qt](https://github.com/odinblockchain/Odin) headlessly through the `odind` executable.
 
@@ -86,6 +86,9 @@ Once you have setup your VPS and you have the IP address you can use to access i
 ssh -i ~/.ssh/id_rsa root@123.11.22.123
 ```
 
+### Building the ODIN Wallet from source
+Skip to "Downloading ODIN-Qt" if you prefer to skip building ODIN-Qt from the source (GitHub) repository. Many people prefer to build cryptocurrency wallets from source. While this route can take a little longer, it is definitively viable and you can build the wallet on a cheap VPS. You'll need to follow the steps below to build ODIN-Qt from source.
+
 #### Begin installing dependencies
 ```
 # Update your Ubuntu software package manager
@@ -158,7 +161,14 @@ ln -s ~/github/odin/src/odin-cli /usr/local/bin/odin-cli
 ln -s ~/github/odin/src/odin-tx /usr/local/bin/odin-tx
 ```
 
+### Downloading ODIN-Qt
+If you'd prefer to just download the ODIN-Qt wallet and *not* build from source, you can download the latest stable release of ODIN Blockchain to your VPS and "copy" the special executable files to the appropriate directory. Run the following commands one after another to download, unzip, and copy the files.
 
+```
+wget https://github.com/odinblockchain/Odin/releases/download/v1.6.6/odin-1.6.6-x86_64-linux-gnu.tar.gz
+tar zxvf odin-1.6.6-x86_64-linux-gnu.tar.gz
+cp ./odin-1.6.6/bin/odin* /usr/local/bin/
+```
 
 ## Post Setup
 Hey you've made it this far! If everything was successful you can now run `odind` on your VPS to begin running the ODIN-Qt wallet headlessly! But before you do that, and begin staking there are some commands you should know and run first. Please be aware that it may take some time depending on your connection and how big the blockchain is for you to catch up and download everything.
